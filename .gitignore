@@ -1,0 +1,11 @@
+/.local/
+/Holdout/
+**/__pycache__/
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+*.sln
+.env
+*.blend1

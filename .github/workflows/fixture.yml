@@ -1,0 +1,24 @@
+name: Factory Zero open fixture
+on:
+  push:
+    branches: [factory/zero, main]
+    paths: ['Factory/**', 'Source/**', 'Tools/**', '.github/workflows/fixture.yml']
+permissions:
+  contents: read
+jobs:
+  open:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Blender from Ubuntu
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends blender python3-numpy
+      - name: Run open fixture only
+        run: python3 Factory/run.py eval
+      - name: Blender diagnostic
+        if: failure()
+        run: tail -50 .local/attempt-*/blender.log || true
