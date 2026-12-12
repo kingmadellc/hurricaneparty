@@ -43,7 +43,7 @@
   "owner_review_questions": [
     "Which six of twelve new cargo items should join the season?"
   ],
-  "status": "Equipment directions selected. Pending owner choice of six new loads.",
+  "status": "Matt selected equipment, full columns and six season additions. Concept only.",
   "owner_choices": {
     "board": "C · Twin Fin",
     "initial_finishes": "All six declined",
@@ -52,6 +52,22 @@
     "airboat": "C · Franchise",
     "flamingo": "B · Big Float",
     "basket": "B · String Bag",
-    "ramp": "A · Home Court"
+    "ramp": "A · Home Court",
+    "sheet_columns": {
+      "05": "C",
+      "09": "C",
+      "10": "B",
+      "11": "B",
+      "12": "B",
+      "13": "C"
+    },
+    "season_additions": [
+      "01",
+      "02",
+      "03",
+      "06",
+      "08",
+      "12"
+    ]
   }
 }

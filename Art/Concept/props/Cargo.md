@@ -3,9 +3,17 @@
 **CR-005 · Cargo review** · [Back to Jo’s rack](README.md) · [1.8 m rider comparison](scale.svg)
 AI-generated · concept only · not for shipping
 
-**Pick six numbers from 01–12.** A, B and C are alternative looks for each number. The ride is the same across those three looks. Dimensions describe the proposed object, since the detail paintings enlarge the small goods.
+**Matt’s six season additions** · 01 Citrus Fizz, 02 Motel Shade, 03 AM 880, 06 Len’s topiary, 08 Love Birds and 12 Chapel photo booth. Use the small red tags for cargo numbers. Large sheet numbers identify the art.
 
-My first six would be **01, 02, 03, 06, 08 and 12**. Together they give the player six different things to do on a tow. Soften a landing, steal a gust, change destinations, follow a plant, thread a pair through a gap and line up a second photograph.
+| Sheet | Matt’s column | Selected looks on the three rows | Role |
+|---|---|---|---|
+| 09 | C | Sawhorse foam, red cash box with receipt, amber lightning double-neck | Opening jobs |
+| 10 | B | Clear lemon soda, tasseled triangle, red 880 | All three join the season |
+| 11 | B | Floral accordion chest, neon wedge, manatee with a daisy | Manatee joins. Chest and sign in reserve |
+| 12 | B | Grocery cart drum, honeymoon ducks, mesh ball hamper | Ducks join. Drum and ball cart in reserve |
+| 13 | C | Shrimp cooler, orange brush with a duck, miniature chapel | Booth joins. Cooler and roller in reserve |
+
+Each row below describes one load. A, B and C vary the look. Use [the scale comparison](scale.svg) for dimensions. The detail paintings enlarge small goods.
 
 ### The first storm
 
@@ -57,7 +65,7 @@ My first six would be **01, 02, 03, 06, 08 and 12**. Together they give the play
 | 11 · Car wash · heavy, waterlogged · 1.70 m long | The roller soaks up water and digs in. Pop and spin to wring it out for one fast straight before the cloth fills again. | Kip drives through the spray. It leaves one perfect, sparkling stripe down the side of his boat. | Spiral ribbons · mint noodles · orange disks with a duck |
 | 12 · Chapel photo booth · heavy, top-heavy · 1.80 m tall | This empty booth swings nose-out on a turn. Hold a long carve until its lens faces the arch. Cross at the flash for a reverse angle alongside the chapel print. | The chapel takes a picture of the booth taking a picture of the chapel. Len frames both. | Velvet curtains · giant camera · miniature chapel |
 
-### Where to put the first six
+### Proposed order for the six additions
 
 - **Storm two** brings the keg and paired floats out of storage for reopening day. The short cut asks for a gentle landing on one run and a straight approach on the other.
 - **Storm three** lines the sunny canal with Len’s topiary. Let Kip learn a different route while a shrub teaches the rider this one.

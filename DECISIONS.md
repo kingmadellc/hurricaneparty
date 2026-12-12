@@ -21,3 +21,5 @@
 2026-12-12 · CR-005 · Matt accepted the six Jo’s Surf Shop finishes and all three compact tube designs. Let players select earned finishes and change Biscuit’s tube. Same board handling, seat position and lean timing across cosmetics. Unlock order and sample dimensions below remain proposals.
 
 2026-12-12 · CR-005 · Proposal for Matt’s review. Give all three tubes on Biscuit’s first solo ride and unlock one finish per completed storm. Keep the original shop board and let Zen try all six. Offer 01 Citrus Fizz, 02 Motel Shade, 03 AM 880, 06 Len’s topiary, 08 Love Birds and 12 Chapel photo booth as the first six new loads. Matt owns the final six. The scale study uses 9 m for a three-story Big Float against a 1.8 m rider.
+
+2026-12-12 · CR-005 · Matt confirmed the full columns on all rows of each sheet. Use 05 C Jo’s as Kip’s lead sponsor example, 09 C for the three opening loads, 10 B, 11 B, 12 B and 13 C. The season adds 01 soda, 02 shade, 03 transmitter, 06 topiary, 08 Love Birds and 12 photo booth. Retain the other six as reserve concepts. This resolves the cargo selection.

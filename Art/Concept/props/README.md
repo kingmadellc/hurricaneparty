@@ -3,7 +3,7 @@
 **CR-005 · Palmetto Key · Owner review**
 AI-generated · concept only · not for shipping
 
-Matt picked Twin Fin C, all six new finishes, all three of Biscuit’s solo tubes, Franchise C, Big Float B, String Bag B and Home Court A. [Pick six new loads for the season](Cargo.md). The proposals here cover the look and the choices players would get.
+Matt picked Twin Fin C, all six new finishes, all three of Biscuit’s solo tubes, Franchise C, Big Float B, String Bag B and Home Court A. [See the six selected season additions and reserve list](Cargo.md). The proposals here cover the look and the choices players would get.
 
 ## Give the rider the keys
 
@@ -43,6 +43,8 @@ A · Slipway has broad shoulders and a blunt tail. B · Cutwater narrows the nos
 A · Closer is a low gold wedge. B · Executive has a swivel chair and enough chrome to sell you a timeshare. **C · Franchise** has a fluted square bow, high black bench and flat gold canopy. Always leave a clean circle of sky around the fan cage. Kip brings a second boat in the fourth storm of season one.
 
 ![Season two Franchise with three wrap choices](05-franchise.png)
+
+**Matt picked wrap C, Jo’s Surf Shop, as the lead sponsor.** A and B remain in the ad inventory.
 
 **Season two** gives the original Franchise a wider illuminated brow, telescoping mirrors, a trophy on the bow and a replaceable advertising panel. “I can see you coming from three blocks away.” He’s looking in the mirror when you pass.
 
