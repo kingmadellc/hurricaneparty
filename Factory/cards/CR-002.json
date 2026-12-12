@@ -1,0 +1,8 @@
+{
+ "id":"CR-002",
+ "intent":"Compare four finishes on one Pink Flamingo Surge frame before choosing a look.",
+ "outputs":["Design/Art-Direction.md","Art/Concept/surge/","Art/ASSET_LEDGER.md","Review/builder/CR-002.md"],
+ "owner_review_questions":["Which direction A–D should carry through all four phases?","After that selection, do the matched phase keys qualify as M4 targets?"],
+ "deferred_until_selection":"Art/Reference/phase-keys/",
+ "status":"Pending owner"
+}
