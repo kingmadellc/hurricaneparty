@@ -1,0 +1,8 @@
+{
+  "id":"CR-009",
+  "intent":"Propose the first playable M1 minute. Let a wake offer the stairs, let an arch take a picture and leave room for a second attempt.",
+  "outputs":["Art/Concept/cold-open/README.md","Art/Concept/cold-open/Greybox.md","Art/Concept/cold-open/01-wake.png","Art/Concept/cold-open/02-flight.png","Art/Concept/cold-open/03-receipt.png","Art/ASSET_LEDGER.md","Review/builder/CR-009.md","progress.md","DECISIONS.md"],
+  "checks":["12 sequential beats with camera, environmental input cue and voice or silence","One continuous minute including low route, missed jump and optional return","No on-screen teaching text. M1 checks stay separate."],
+  "owner_review_questions":["Approve this as the first M1 playable opening spec, subject to Factory Zero?"],
+  "status":"Creative proposal only. Engineering remains gated."
+}

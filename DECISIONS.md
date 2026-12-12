@@ -7,3 +7,5 @@
 2026-12-12 · D003 · Owner requests a wilder, fun-first voice with little profanity and a broad audience. Propose replacing draft 01’s shelter-crew premise and tone checklist with a freelance rider, local rivalries and player-created spectacle. Draft 02 is for review. D001 and D002 retain their status.
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
+
+2026-12-12 · CR-009 · Matt challenged the upstairs water source and asked for the latest wardrobe throughout. Keep the upper deck rain-wet and put a wood trolley ramp between the flights. Kip’s wake reaches only its foot. Matt approved the revised visual direction. Full first-M1 scene brief awaits sign-off. Keep the existing technical checks and gates.
