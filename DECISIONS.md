@@ -3,3 +3,5 @@
 2026-12-12 · D001 · Owner brief sets a planning approval gate before Factory Zero. The existing checkout workflow only confirms repository access. No product or factory approval inferred.
 
 2026-12-12 · D002 · Proposed for review against D001. Treat back-wall arrival as the start of progressive closure and use a CPU-authoritative surface for replay. Immediate closure removes the reversal ride. GPU readback introduces timing variance. Pending owner decision.
+
+2026-12-12 · D003 · Owner requests a wilder, fun-first voice with little profanity and a broad audience. Propose replacing draft 01’s shelter-crew premise and tone checklist with a freelance rider, local rivalries and player-created spectacle. Draft 02 is for review. D001 and D002 retain their status.
