@@ -1,6 +1,6 @@
 # Palmetto Key · First district
 
-**CR-004 · Owner review** · [Canon 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md) · [Phase keys](https://github.com/kingmadellc/hurricaneparty/blob/2dc8a7989ea19a94fb2c0e7747e876f03f4c2b9f/Design/Art-Direction.md) · [Inspection](../../../Review/builder/CR-004.md) · [Image ledger](../../ASSET_LEDGER.md)
+**CR-004 · Layout and sites approved** · [Canon 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md) · [Phase keys](https://github.com/kingmadellc/hurricaneparty/blob/2dc8a7989ea19a94fb2c0e7747e876f03f4c2b9f/Design/Art-Direction.md) · [Inspection](../../../Review/builder/CR-004.md) · [Image ledger](../../ASSET_LEDGER.md)
 
 From the pier you can see the water tower. From the tower you can see the school gym. From the gym you can see the exact moment somebody decides a bait shop has a drive-through.
 
@@ -10,7 +10,7 @@ From the pier you can see the water tower. From the tower you can see the school
 
 Matt chose the rain-lit aerial for the district map. North is up. The pier sticks out into the ocean on the right. The private launch tower across the lagoon marks west. The top of the ridge stays dry.
 
-**Layout review** · Does the pier-to-canals route work with the finish up by the tower and a southern detour past Nia’s?
+**Approved layout** · Matt approved the pier-to-canals layout with the southern diner loop and ridge finish. The first three greybox sites are the Pink Flamingo stairs with the chapel exit, Walt’s bait shop cut and the ridge gym ramp.
 
 Earlier alternatives · [A · Night grid](map-a-night-grid.png) · [C · Street atlas](map-c-street-atlas.png)
 
@@ -60,7 +60,7 @@ The pass-through window is a new proposal. See whether the opening stays temptin
 
 Keep the landing separate from the stands. Compare a loaded arrival against a light one and watch for the point where the sign stops looking worth it.
 
-**Proposed first greybox** · These three sites test different decisions. The motel trades speed for height, the cut turns a familiar path around, and the gym offers one last chance to show off with everything in tow. Treat the chapel as the low exit of the motel fork. Matt chooses the first three sites. This review authorizes no implementation.
+**First greybox sites** · These three sites test different decisions. The motel trades speed for height, the cut turns a familiar path around, and the gym offers one last chance to show off with everything in tow. Treat the chapel as the low exit of the motel fork. This review authorizes no implementation.
 
 ## Six establishing paintings
 
@@ -84,4 +84,4 @@ Keep the landing separate from the stands. Compare a loaded arrival against a li
 | [![High angle comparisons](studies/b-high-angle.png)](studies/b-high-angle.png) | [![Sideline comparisons](studies/c-sidelines.png)](studies/c-sidelines.png) |
 | Look above the roofline for the next turn. | Let the camera, buoy or gull get in the way of the picture. |
 
-These location letters describe camera choices independently of the three maps. All images are AI-generated · concept only · not for shipping. Pending owner review.
+These location letters describe camera choices independently of the three maps. All images are AI-generated · concept only · not for shipping. Image use remains subject to owner review.

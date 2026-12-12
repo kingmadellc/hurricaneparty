@@ -16,12 +16,15 @@
     "Compare A, B and C compositions and show six establishing paintings at the specified phases.",
     "Check three painted forks with a shared approach, two distinct lines and a visible landing."
   ],
-  "owner_review_questions": [
-    "Does the pier-to-canals layout with the ridge finish and southern diner loop earn sign-off?",
-    "Which three locations should be the first greybox?"
-  ],
-  "status": "Map direction selected. District layout and first three greybox locations pending owner review.",
+  "owner_review_questions": [],
+  "status": "Matt approved map B, layout and the first three greybox sites. Engineering gates unchanged.",
   "owner_choices": {
-    "illustrated_map": "B · Storm Aerial"
+    "illustrated_map": "B · Storm Aerial",
+    "layout": "Pier to canals, diner loop and ridge finish",
+    "first_greybox": [
+      "Pink Flamingo stairs with chapel exit",
+      "Bait shop cut",
+      "Ridge gym ramp"
+    ]
   }
 }
