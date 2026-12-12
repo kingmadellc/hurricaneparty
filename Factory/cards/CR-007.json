@@ -1,0 +1,15 @@
+{
+  "id": "CR-007",
+  "intent": "Choose a readable title and a family of original in-world marks. Keep Frankie's same sponsor slot recognizable at three scales.",
+  "outputs": [
+    "Art/Concept/brand/README.md", "Art/Concept/brand/wordmarks", "Art/Concept/brand/town", "Art/Concept/brand/sponsors",
+    "Art/ASSET_LEDGER.md", "Review/builder/CR-007.md", "DECISIONS.md", "progress.md"
+  ],
+  "checks": [
+    "Six title options on light, dark and storm imagery with 16-pixel favicon tests.",
+    "Compare four alternative directions per local sign. Include all eight fictional identities.",
+    "Apply one sponsor to the tower, gym and hull. Verify small format contrast and that all vector files resolve locally.",
+    "Record trademark and similarity review as outstanding for all names and marks before public use."
+  ],
+  "owner_review_questions": ["Which title A–F should lead?", "Which local marks A–C are canon for each of the eight names?"]
+}
