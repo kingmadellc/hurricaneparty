@@ -7,3 +7,5 @@
 2026-12-12 · D003 · Owner requests a wilder, fun-first voice with little profanity and a broad audience. Propose replacing draft 01’s shelter-crew premise and tone checklist with a freelance rider, local rivalries and player-created spectacle. Draft 02 is for review. D001 and D002 retain their status.
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
+
+2026-12-12 · CR-008 · For owner review. Choose a voice for Frankie, judge the 20 priority reads against footage, and choose one of three original six-note all-clear sketches. Keep ignition to rumble clear for five seconds. No casting or licensing decision.
