@@ -7,3 +7,5 @@
 2026-12-12 · D003 · Owner requests a wilder, fun-first voice with little profanity and a broad audience. Propose replacing draft 01’s shelter-crew premise and tone checklist with a freelance rider, local rivalries and player-created spectacle. Draft 02 is for review. D001 and D002 retain their status.
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
+
+2026-12-12 · CR-003 · Matt requested cast concepts using draft 03. Open choices include the visual treatment from CR-002 and the defaults for Frankie, Kip, Biscuit and the three rider looks.
