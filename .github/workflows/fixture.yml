@@ -16,6 +16,9 @@ jobs:
       - name: Install Blender from Ubuntu
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends blender
+          sudo apt-get install -y --no-install-recommends blender python3-numpy
       - name: Run open fixture only
         run: python3 Factory/run.py eval
+      - name: Blender diagnostic
+        if: failure()
+        run: tail -50 .local/attempt-*/blender.log || true

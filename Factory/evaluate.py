@@ -1,3 +1,5 @@
+from baseline import literal
+from itertools import zip_longest
 import os
 import hashlib
 import json
@@ -20,13 +22,16 @@ inputs = (HERE / "inputs.log").read_bytes()
 trace = sp.check_output([exe, str(cfg["seed"]), str(cfg["gravity_um_tick2"])], input=inputs)
 (out / "replay.jsonl").write_bytes(trace)
 digest = hashlib.sha256(trace).hexdigest()
+differences = [i for i, (x, y) in enumerate(zip_longest(literal(), map(json.loads, trace.splitlines())), 1) if x != y]
+if differences:
+    raise RuntimeError(f"first divergence tick {differences[0]}, {len(differences)} different frames")
 if digest != (HERE / "reference.sha256").read_text().strip():
     raise RuntimeError("replay diverged")
 with (out / "blender.log").open("w") as log:
     sp.run(["blender", "-b", "--factory-startup", "-t", "2", "--python-exit-code", "1",
             "-P", "Tools/blender_export.py", "--", out], env=dict(os.environ, BLENDER_USER_RESOURCES=str(out / "resources")), stdout=log, stderr=sp.STDOUT, check=True)
 score = dict(commit=sp.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
-             ticks=len(trace.splitlines()), sha256=digest, different_frames=0,
+             ticks=len(trace.splitlines()), sha256=digest, different_frames=len(differences),
              blender=json.loads((out / "marker.json").read_text()),
              seconds=time.monotonic()-start, holdout=None, promotion=False)
 (out / "scorecard.json").write_text(json.dumps(score, indent=2))

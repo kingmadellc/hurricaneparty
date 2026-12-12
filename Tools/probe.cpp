@@ -21,8 +21,8 @@ int main(int argc, char** argv) {
     while (std::getline(std::cin, line)) {
         std::istringstream fields(line);
         int axis, count;
-        std::string extra;
-        if (!(fields >> axis >> count) || fields >> extra || axis < -1 || axis > 1
+        std::string a, b, extra;
+        if (!(fields >> a >> b) || !parse(a, axis) || !parse(b, count) || fields >> extra || axis < -1 || axis > 1
             || count <= 0 || count > 108000 - world.tick) return 2;
         for (int i = 0; i < count; ++i) {
             world.step(axis, gravity);
