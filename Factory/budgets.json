@@ -1,0 +1,5 @@
+{
+ "product":{"iterations":5,"wall_minutes":120,"cpu_hours":8,"gpu_hours":1,"api_usd":0},
+ "player":{"iterations":2,"wall_minutes":30,"cpu_hours":2,"gpu_hours":0,"api_usd":0},
+ "factory":{"iterations":3,"wall_minutes":90,"cpu_hours":6,"gpu_hours":1,"api_usd":0}
+}

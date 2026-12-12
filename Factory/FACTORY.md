@@ -57,3 +57,9 @@ For tuning, back up one versioned file every iteration. Establish variability ov
 Weekly scorecard by build, hardware and policy: median and p90 card-to-verified time, human minutes/accept, escaped detectable defects/all detectable defects, reverts/merges by cause, runtime p95, inconsistent repeats/identical reruns, pooled open–sealed gap, spend vs caps, owner ratings and trends. Show denominators and unknowns for empty samples. Track haul median, extraction and crash rates separately. Log prediction before outcome, Brier = mean squared probability error by role/category, plus measured numeric delta vs forecast. Publish internally with top lessons and next experiment.
 
 First retro times the gravity card from red fixture to acceptance, counts manual steps and spend, replays ten times, injects one bad default, one denied holdout read and one stop during promotion. Measure detection and halt latency. Candidate improvement: first-divergence report. Compare diagnosis minutes with and without it on matched faults, require identical detection. If ineffective, reject and re-plan.
+
+## Review clarifications · M0
+
+A human-found reproducible escape stays open until a runnable regression fails against the affected build and passes against the fix within one cycle. Preserve subjective judgments with the owner. Freeze median haul, extraction and crash predictions before every balance trial. Score numeric errors and their predeclared probability events separately for all three.
+
+Post-merge sealed verification means checking the custodian signature and identity of the exact tested artifact again. A digest change requires a new review. Test interruption between merge and verification. The last verified pointer remains authoritative until the atomic advance.

@@ -74,7 +74,7 @@ Daily UTC seed freezes one signed snapshot for all ranked attempts. Fixed offici
 
 ### M3 · Extraction · 24–38
 
-8–12 days tow, rescue and rival, 6–10 banking and rebuild, 6–10 host and Zen, 4–6 tuning. Test light guitar, heavy box, fragile sign, single sled and family plus dog. Relative-water quadratic drag and increased effective mass change turning. Verify heavier loads coast less and fragile damage is deterministic. One boat selects nearest reachable high-value cargo, repaths around obstacles and yields to a wake. Test ties and blocked paths. No combat.
+8–12 days tow, rescue and rival, 6–10 banking and rebuild, 6–10 host and Zen, 4–6 tuning. Test light foam blank, heavy cash box, fragile guitar, single sled and family plus dog. Relative-water quadratic drag and increased effective mass change turning. Verify heavier loads coast less and fragile damage is deterministic. One boat selects nearest reachable high-value cargo, repaths around obstacles and yields to a wake. Test ties and blocked paths. No combat.
 
 Bank once at ramp or timed basket. Chain style applies to every delivered item, crash resets it, unbanked cargo expires. Before eye choose target haul and time. Lock both and display maximum loss. Proposed safe/measured/aggressive caps 5/10/15% of style bonus only, never principal or rescue credit. Recommend at most quarter Kelly using estimated success and displayed payoff, floor zero. Resolve equality as success. Test early, exact, late, disconnect and duplicate transactions. Persist one mutually exclusive rebuild and verify changed route next run.
 
