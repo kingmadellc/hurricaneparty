@@ -1,0 +1,22 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "type":"object","additionalProperties":false,
+ "required":["version","session","consent","consentVersion","expires","seed","tick","build","stateHash","scenario","event","hardware","bundle","input","frameUs","flags"],
+ "properties":{
+  "version":{"const":0},
+  "session":{"type":"string","pattern":"^[0-9a-f]{32}$"},
+  "consent":{"const":true},"consentVersion":{"type":"integer","minimum":1},
+  "expires":{"type":"integer","minimum":1},
+  "seed":{"type":"integer","minimum":0,"maximum":4294967295},
+  "tick":{"type":"integer","minimum":0},
+  "build":{"type":"string","pattern":"^[0-9a-f]{40}$"},
+  "stateHash":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+  "bundle":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+  "scenario":{"enum":["probe"]},
+  "event":{"enum":["reset","step","finish","marker"]},
+  "hardware":{"enum":["linux","pc","series-x","series-s"]},
+  "input":{"enum":[-1,0,1]},
+  "frameUs":{"type":"integer","minimum":0},
+  "flags":{"type":"integer","minimum":0}
+ }
+}
