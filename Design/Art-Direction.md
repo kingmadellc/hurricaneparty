@@ -1,10 +1,24 @@
-# HURRICANE PARTY · Art direction 01
+# HURRICANE PARTY · Art direction 02
 
 **Put the camera where you can feel the line go tight.** The rider is trying to find another ten feet of water before the stairs. Somewhere behind them a man has paid good money to have an airboat wrapped in gold. Let him be ridiculous. Let the rider concentrate.
 
-This is a visual development brief for Unreal Engine 5.8. The SURGE studies are proposals. Matt picks a direction before the phase keys are made and reviews the keys separately before M4.
+Matt chose **D’s storm lighting, B’s salt-worn surfaces and A’s defined waves** for Unreal Engine 5.8 visual development. Follow the pink light across chipped plaster. Give each crest a face broad enough to steer by. The four concept keys below await Matt’s M4 decision.
 
-## SURGE · choose one direction
+## One afternoon at the Pink Flamingo
+
+| [01 · Outer bands](../Art/Reference/phase-keys/01-outer-bands.png) | [02 · Surge](../Art/Reference/phase-keys/02-surge.png) |
+|---|---|
+| ![Shallow sets reach the yellow convertible beside the motel stairs.](../Art/Reference/phase-keys/01-outer-bands.png) | ![Dark crests carry the rider toward a sheet of water on the stairs.](../Art/Reference/phase-keys/02-surge.png) |
+| The white lines still divide the lot. The convertible has an excellent parking spot for about another minute. | Follow the aqua crest up the wet stairs or slip under the heart. Keep both exits clear of the spray. |
+| **[03 · Eye](../Art/Reference/phase-keys/03-eye.png)** | **[04 · Back wall](../Art/Reference/phase-keys/04-back-wall.png)** |
+| ![The chapel and bell reflect in gold water. The private pad stands to the left of the water tower.](../Art/Reference/phase-keys/03-eye.png) | ![The flags swing to the left above the arch while long seams of foam head out toward the pier.](../Art/Reference/phase-keys/04-back-wall.png) |
+| The flags droop. The arch completes a circle with its reflection. Look for the launch gantry against the cloud wall. | The pennants have switched sides. Follow the long foam streaks through the arch toward the pier. |
+
+**Review cue.** Cover the headings and put the frames in order. Where would you turn? What tells you the water has changed direction?
+
+## Earlier Surge explorations
+
+These show where the light, wear and crest shapes came from. The keys above supersede the visible battery packs in these studies.
 
 | A · Cut paint | B · Salt wash |
 |---|---|
@@ -25,9 +39,9 @@ From a low chase view, read the edge biting, the taut length of rope, then the g
 
 ## The power to tow
 
-The rider built a self-propelled electric surfboard with a second, supercharged battery for towing. Give the tail enough volume to hide a waterjet. A broad, clipped stern and a bevelled graphite edge separate it from a thin surf deck. The low secondary pack slots into the tail behind the rear binding. Two glove-sized latches, a recessed light bar and a different wear pattern tell the story of an upgrade. The stock pack sits flush beneath the standing area. Carry the attachment load in the board’s aft tow point. Trace the line clear of the rider’s feet. Treat that tow placement as a visual proposal for later review.
+The rider built a self-propelled electric surfboard with a second, supercharged battery for towing. Give the tail enough volume to hide a waterjet. A broad, clipped stern and a bevelled graphite edge separate it from a thin surf deck. Recess both batteries inside the hull. Behind the rear boot the diamond traction pad stays flat, with a continuous cream stripe all the way to the stern. Only a hairline service seam and a pin-sized charge indicator in the mint rail give the upgrade away. Hide the fasteners below the service panel. Carry the attachment load in the board’s aft tow point. Trace the line clear of the rider’s feet. Treat that tow placement as a visual proposal for later review.
 
-From behind, a tight white trail comes straight out of the drive. The softer, wider fan of displaced water peels away from the loaded edge. Even in a still, one should say power and the other turn. Keep the battery light legible in daylight and small enough to lose against the chapel neon at distance. Physical scraping, exposed gasket seams and painted repairs belong here. The technology should feel within reach of Paz’s workshop.
+From behind, a tight white trail comes straight out of the drive. The softer, wider fan of displaced water peels away from the loaded edge. Even in a still, one should say power and the other turn. The jet and taut rope do the talking at speed. Save the indicator for close-ups. Sanded edges and painted repairs belong here. The technology should feel within reach of Paz’s workshop.
 
 **Rider kit.** Trade the loose shorts for an ankle-length midnight technical surf suit with asymmetric coral blocking, a diagonal cream racing stripe and articulated knees. Echo the stripe on the tail. A cropped flotation vest sits snug over the suit. Damp curls escape a tied-back silhouette. Aim for an unmistakable local athlete even when the only view is the back of one shoulder and a bent knee. Keep all identifying graphics fictional.
 
@@ -86,14 +100,8 @@ Grim disaster footage, real damage and people in distress would tell the wrong s
 
 Use fictional names, structures and equipment throughout. E10+ and PEGI 7 are creative targets. The crowd at the gym is the party.
 
-## Matched camera protocol · after selection
+## Matched camera notes
 
-Choose the approved SURGE frame as the registration plate. Record the crop, horizon, vanishing point, stair landing, arch apex, pad and shoreline on a transparent guide. Block the same world positions for the hood, flags and pier direction. Keep camera transform, lens, aspect, rider path and object scale fixed. Use a consistent exposure baseline. Change the sky, water height, wind, flow, wetness and light. Preserve the static launch structure in all four, with the clearest view in the eye.
+Use [Surge](../Art/Reference/phase-keys/02-surge.png) as the registration plate. The blade of the stairs rises on the left third. The rider’s head sits at roughly 36% of the width and the chapel heart at 66%. Keep the water low in the gap between the rider’s eyes and both exits. The launch gantry stands left of the water tower. The fan breaks frame right, with the line falling diagonally from the stern toward the cash box.
 
-Overlay the four keys at half opacity. Flag any drift at the roof, arch or stair top before comparing waterlines. Shuffle the unlabelled keys and ask Matt to order them and point out the reversal. Save only after the first selection under `Art/Reference/phase-keys/`. Record the second decision before calling anything an M4 comparison target.
-
-### Pink Flamingo camera notes
-
-Use the water tower through the arch as a registration point. In the chase studies, the tower sits at about 66% of frame width, the stairs at 20%, the rider’s head at 36% and the sled at 72%. The fan breaks frame right. The rope drops diagonally between the rider and the cash box. Keep a low saddle in the active wave between the rider’s eyes and the two exits. Leave the submerged parking lines just visible under the next trough.
-
-For the next plate, distinguish the inland water tower from the private pad farther across the lagoon. Check the distant silhouette before using the plate as a lens reference. A chase still can compress Kip’s depth. Verify his bow stays behind the rider in a side view before trusting any overtake composition. Establish wind direction with a single pennant near the arch and mirror its deflection for the reversal.
+For an engine comparison, lock camera transform, lens, aspect, placement and rider path. Keep a baseline exposure and vary water level, flow, wind, sky and wetness. Register to the bell, heart and upper stair landing. Check the horizon separately. In these concepts the water tower shifts right in the Eye, and the right-edge crop leaves Kip’s depth ambiguous. Establish the tower and pad in one location and verify the trailing boat from the side in a future blockout. See [comparison notes](../Review/builder/CR-002.md).
