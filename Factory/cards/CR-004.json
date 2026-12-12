@@ -17,8 +17,11 @@
     "Check three painted forks with a shared approach, two distinct lines and a visible landing."
   ],
   "owner_review_questions": [
-    "Which map layout, if any, should be signed off?",
+    "Does the pier-to-canals layout with the ridge finish and southern diner loop earn sign-off?",
     "Which three locations should be the first greybox?"
   ],
-  "status": "Concepts only. Pending owner."
+  "status": "Map direction selected. District layout and first three greybox locations pending owner review.",
+  "owner_choices": {
+    "illustrated_map": "B · Storm Aerial"
+  }
 }

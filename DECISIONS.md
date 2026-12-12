@@ -13,3 +13,5 @@
 2026-12-12 · CR-004 · Matt declined the initial map style. Keep its coast order as a working assumption and compare three revisions on the same district. A is a dark navigational map, B a true aerial at storm light, C a graphic street atlas. No layout or treatment is selected.
 
 2026-12-12 · CR-004 · Proposed a southern diner loop, a pass-through shrimp window and a finish kicker by the school sign. Recommended the motel fork, bait shop cut and gym ramp for the first greybox. Open for Matt’s layout, map style and site selection. No implementation authorization.
+
+2026-12-12 · CR-004 · Matt selected B · Storm Aerial as the illustrated map direction for Palmetto Key. District layout and the first three greybox locations remain open.

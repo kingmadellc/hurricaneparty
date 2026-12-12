@@ -4,16 +4,15 @@
 
 From the pier you can see the water tower. From the tower you can see the school gym. From the gym you can see the exact moment somebody decides a bait shop has a drive-through.
 
-## Three maps of the same district
+## Selected map · B · Storm Aerial
 
-North is up. The pier sticks out into the ocean on the right. The unmarked private launch tower across the lagoon marks west. The top of the ridge stays dry.
+[![Storm light on the roofs between the lagoon and the ocean, with arrows tracing both currents](map-b-storm-aerial.png)](map-b-storm-aerial.png)
 
-| [A · Night grid](map-a-night-grid.png) | [B · Storm aerial](map-b-storm-aerial.png) | [C · Street atlas](map-c-street-atlas.png) |
-|---|---|---|
-| [![Dark asphalt and luminous canal edges](map-a-night-grid.png)](map-a-night-grid.png) | [![Storm light on the roofs between two shores](map-b-storm-aerial.png)](map-b-storm-aerial.png) | [![Flat district diagram with landmark symbols](map-c-street-atlas.png)](map-c-street-atlas.png) |
-| Thin cyan shorelines separate the canals from the road. | Late sun catches the flooded crossing and wet parking lot. | The flamingo, hook and diner symbols separate the stops at a glance. |
+Matt chose the rain-lit aerial for the district map. North is up. The pier sticks out into the ocean on the right. The private launch tower across the lagoon marks west. The top of the ridge stays dry.
 
-**Map call.** Does the pier-to-canals layout work, with the finish up by the tower and a southern detour past Nia’s? Which treatment should carry forward? The alternatives share landmark order. Individual roofs and side streets vary.
+**Layout review** · Does the pier-to-canals route work with the finish up by the tower and a southern detour past Nia’s?
+
+Earlier alternatives · [A · Night grid](map-a-night-grid.png) · [C · Street atlas](map-c-street-atlas.png)
 
 ## Routes only
 
