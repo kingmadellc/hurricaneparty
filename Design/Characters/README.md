@@ -4,7 +4,7 @@
 
 **The chapel camera test.** Cover the name. Shrink the figure to the size of a guest in the back of a bad wedding photo. Can you tell who came along, and what they were doing when the flash went off?
 
-These are working briefs for thirteen concept sheets. The cast comes from [canon draft 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md). The next image pass depends on Matt's CR-002 choice. The descriptions below are proposals for the artist, with no character defaults selected.
+These are working briefs for thirteen concept sheets. The cast comes from [canon draft 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md). See the [illustrated cast gallery and current owner choices](../../Art/Concept/characters/README.md). Matt selected D lighting, B weathering and A wave shapes for this round. Ages and clothing details remain casting proposals.
 
 ## Sheet index
 
@@ -15,8 +15,8 @@ These are working briefs for thirteen concept sheets. The cast comes from [canon
 | 03 | June Henderson | Calling the outside line and keeping her own score from the sled. |
 | 04 | Len Henderson | The gardener quietly practicing Biscuit’s lean in a folding chair. |
 | 05 | Biscuit | Ears giving the direction away one instant before his paw lifts. |
-| 06 | Jo Bell | Dating her second signature across the old balcony scratch. |
-| 07 | Paz Vega | Finding that second wrench, and trying to remember where she put the first. |
+| 06 | Jo Bell | Testing the repair the customer swore was done by a professional. |
+| 07 | Paz Vega | Calibrating the spoon at the marina. |
 | 08 | Walt Reed | Keeping the cash box exactly level while everything else tilts. |
 | 09 | Nia Brooks | Handing down a landing score with the authority of the breakfast rush. |
 | 10 | Kit Lane | Hand moving to the other neck for two notes that are already late. |
@@ -34,7 +34,7 @@ Use a quiet warm paper ground and generous margins. Keep figures at a common sca
 | Left | Equal-height full-body front and three-quarter views. Show planted feet or paws. Check that seams, hairline, dominant hand, prop scale and the side of every patch agree. |
 | Center | Three close expressions at the same head angle. Give each a different reason to look off camera. |
 | Right | One large gesture with a single identifying prop. Show what the hands are doing. Leave space around the prop so the action reads in silhouette. |
-| Lower strip | Place flat material chips with sRGB values beside pure black, unshaded cutouts on white. Include an unassisted body silhouette and a prop pose. Preserve the gaps between arm and body, under a muzzle or around a handle. |
+| Outer columns | Put flat palette chips with each row letter and the black silhouette at the far right. The action sheet has its own strip below each pose. Preserve the gaps between arm and body, under a muzzle or around a handle. |
 | Footer | Exactly two personality lines grounded in draft 03 with a section reference. Label invented costume and casting details as proposals. |
 
 Give contenders equal lighting, area and finish. Compare three or four shapes before polishing any one. In the three-rider comparison, repeat the full set of views, expressions, gesture, swatches and silhouette for each look. Use one set of shared personality lines for the role. The rider’s name is a separate choice.
@@ -42,15 +42,15 @@ Give contenders equal lighting, area and finish. Compare three or four shapes be
 ## Continuity checks for the artist
 
 - **People who work here.** A local’s repaired seam or well-used tool should tell us more than a smile at the camera. Keep Kip immaculate down to the last fastener. His reaction to losing the line can break that composure.
-- **The same dog in two sheets.** Transfer the ear lengths, muzzle, center of gravity and tie width from sheet 05 to 13. Give each Biscuit contender the same lean, airborne and wet tests. The fitted seat stays under him in the airborne picture. Vary the ties separately. At small size, test the contour without the tie or markings, then put the tie back. A plush should keep that read with stitched features, a few broad fabric panels and a soft sewn-on bow.
+- **The same dog in two sheets.** Transfer the ear lengths, muzzle, center of gravity and tie width from sheet 05 to 13. Use Matt’s French bulldog A in the lean, airborne and wet tests. The fitted seat stays under him in the airborne picture. Vary the ties separately. At small size, test the contour without the tie or markings, then put the tie back. A plush should keep that read with stitched features, a few broad fabric panels and a soft sewn-on bow.
 - **The same old friends.** Pair June’s elbow with the lower edge of a print and Len’s matching bow with Biscuit’s. Their scale should make sense together. Keep the choice of season ending open.
-- **The rider’s back matters.** Show the leaning stripe, compact flotation vest, distinctive technical suit and electric board. Preserve a view of the extra battery behind the binding and show how the board pulls the sled. Matt’s latest styling direction supersedes the shorts in the earlier draft for this exploration.
+- **The rider’s back matters.** Show the leaning stripe, compact flotation vest, distinctive technical suit and electric board. Keep the second battery buried under the traction pad. Show the jet and how the board pulls the sled. Matt’s latest styling direction supersedes the shorts in the earlier draft for this exploration.
 - **Lighting.** Sample the chosen CR-002 plate for the key and reflected color. Keep chips flat so the same cloth can be identified in noon sun and a squall. Reserve wet highlights for rain-facing material. Check the crew in grayscale and as individual silhouettes against both foam and dark water.
 
 ## Delivery and review
 
-Work in fictional Palmetto Key, with original adult characters, invented props and unbranded equipment. Keep the course safe, everyone unhurt, the party alcohol-free and the tone suitable for E10+ / PEGI 7. Use the shared media lease for the eventual render pass. Describe colors, materials and lighting directly in prompts.
+Work in fictional Palmetto Key, with original adult characters, invented props and unbranded equipment. Keep the course safe, everyone unhurt, the party alcohol-free and the tone suitable for E10+ / PEGI 7. Use the shared media lease for concept and QA work. Describe colors, materials and lighting directly in prompts.
 
 Store image files in `Art/Concept/characters/`. Log every image in [the asset ledger](../../Art/ASSET_LEDGER.md) with source tool, available model identifier, full prompt, date, **AI-generated · concept only · not for shipping** and **Pending owner**. Inspect the rendered files for extra fingers, duplicated faces, inconsistent views, clipped limbs, mistaken props and gray interior detail in silhouette panels. Record unresolved issues in [the builder report](../../Review/builder/CR-003.md).
 
-After seeing the comparison sheets, Matt selects Frankie, Kip, Biscuit and the starting rider defaults. Hold refinement for those selections.
+The gallery records Matt’s selections. A chosen direction still needs a separate review before any production use.

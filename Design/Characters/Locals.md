@@ -10,11 +10,11 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 **B · Parking enforcement** — Long narrow build, broad flip-up sun visor and one hand parked permanently at the hip.<br>
 **C · Outside lane** — Compact powerlifter, curled-under silver bob, round stopwatch on a short strap, two planted feet angled out.
 
-**Front / ¾** — Early sixties. A pressed route shirt tucked into high-waisted navy trousers. A sun-faded orange safety sash ends in a fan of laminated route cards. Turn her to expose the tiny convex bus mirror bolted to the score clipboard. June can see the entire back row from a folding chair.
+**Front / ¾** — Casting ages for A, B and C are 43, 31 and 62. A pressed route shirt tucked into high-waisted navy trousers. A sun-faded orange safety sash ends in a fan of laminated route cards. Turn her to expose the tiny convex bus mirror bolted to the score clipboard. June can see the entire back row from a folding chair.
 
 **Expressions** — Eyes up in the mirror, lips motionless · one eyebrow at a disputed decimal · both cheeks lifting as she realizes the camera caught her winning.
 
-**Signature pose** — In a fitted flotation vest on the stationary sled, she calls the outside turn with one long forearm while the other elbow fills the chapel lens. The scorecard on her knee gives her own elbow a ten.
+**Signature pose** — Rehearsing in a fitted flotation vest on a folding chair, she calls the outside turn with one long forearm while the other hand steadies her clipboard. The scorecard on her knee gives her own elbow a ten.
 
 **Chips** — Route navy `#1D3448` · traffic orange `#F58435` · faded pool tile `#8BBDB7` · sun cream `#F7E7BD`.<br>
 **Black test** — Read the driver’s command through the right angle of that enormous elbow and the level chin.
@@ -28,7 +28,7 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 **B · Lawn judge** — Short and barrel-shaped, sharp side part, tucked polo, crisp Bermuda shorts and long socks.<br>
 **C · Orchid club** — Lanky elbows, a tuft of white curls, deep bell-shaped potting apron and very skinny ankles.
 
-**Front / ¾** — Late sixties. Embroidered patch of a lawn with a perfect stripe down it. His immaculate white gardening shoes have two grass-green toes. On the turn, show a waterproof wallet gusset thick with versions of the same bad photo. A folded bow tie peeks from a clear orchid bag.
+**Front / ¾** — Casting ages for A, B and C are 60, 34 and 76. Embroidered patch of a lawn with a perfect stripe down it. His immaculate white gardening shoes have two grass-green toes. On the turn, show a waterproof wallet gusset thick with versions of the same bad photo. A folded bow tie peeks from a clear orchid bag.
 
 **Expressions** — Squinting down a crooked hedge · suddenly alert at the click of a camera · quiet eyes crinkling as he slips the print into his pocket.
 
@@ -40,23 +40,24 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 > “You kept the tie dry.”<br>
 > “He slept in it. I let him.”
 
-## Jo Bell · County land-speed record, screen door division
+## Jo Bell · A surf shop with a repair queue
 
-**A · Rail inspector** — Tall, long forearms, tied-back braid dropping to one side and a severe horizontal apron hem.<br>
-**B · Surf-shop original** — Stocky shoulders, close silver crop, broad roll-cuffed trousers and bare ankles.<br>
-**C · Sunday shaper** — Low wiry stance, rolled bandana knotted high and a wide triangular wax pouch off one hip.
+**A · Dawn patrol** — Age 32. A faded cap, a stripe of zinc and a sun shirt with the sleeves pushed up. Put her eye level with the board’s rail. She has already found the spot. Someone tried to fill it with pink wax.
 
-**Front / ¾** — Mid-fifties. A faded shop shirt with a patch sewn over the spot where a pen has leaked every summer. Chalk dust in the wrist creases. On the turn, give her a neatly stitched side pocket holding four permanent markers, each a little shorter than the last.
+**B · The glassing bay** — Age 47. Two pencils in a loose knot of curls, old readers on a cord, flying fish inked on a strong upper arm. She leans into the patch with the heel of one palm. If the repair moves, it’s spending the night.
 
-**Expressions** — Looking straight down a rail, one eye shut · grieved by a millimetre of daylight · almost letting a proud smile get away.
+**C · The original** — Age 61. Red glasses in a tangle of silver hair, faded mango shirt over cut-off jeans. A long pair of calipers hangs over a blue blank. The expression says she can tell you how thick it is before the tips touch.
 
-**Signature pose** — Signs the underside of a foam blank on two padded stands. Behind her sits a beautifully shaped spare board with one surviving brass door hinge. The county record ribbon is on the hinge.
+**Front / ¾** — Check the working shoulder, reach and stance. Each uses a different way to judge a board. Keep the hip turned toward the bench, feet apart, weight on the planted leg.
 
-**Chips** — Workshop cyan `#368F96` · coral pencil `#DB624B` · foam `#F5ECD6` · washed indigo `#344761`.<br>
-**Black test** — A bent inspection arm makes a small window beneath her chin. Keep it open even when the board fills the lower third.
+**Expressions** — A sights a high spot, cracks up and lets half a smile escape. B rolls her eyes, checks the seam through her readers and decides she likes the repair. C winces, gives up trying to keep a straight face and checks the customer’s reaction.
 
-> “I got tired of waiting. Shaped a door.”<br>
-> “Door’s doing well, thanks.”
+**Chips** — A has seafoam, coral, sand and deep teal. B has faded purple, shrimp, canvas and dark bottle green. C has mango, sunset pink, sea glass and lagoon blue.
+
+**Black test** — Check cap and bun against the broad bare shoulders of B and the loose square camp shirt of C.
+
+> “That blank you brought me? You’re standing on it.”<br>
+> “Saved the curly bits for your rails.”
 
 ## Paz Vega · If it fits in a golf cart, it’s a golf cart part
 
@@ -64,7 +65,7 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 **B · Backyard engineer** — Tall straight back, tight high ponytail, rolled sleeves and low-slung flared utility belt.<br>
 **C · Marina service** — Lean forward pitch, angular cap with the brim flipped up, coveralls tied in a knot at the hip.
 
-**Front / ¾** — Early thirties. A neat tan line at the cuff, wet mechanic’s canvas worn pale at both knees, one spotless inspection glove. Turn to reveal the spoon holster sewn as carefully as the wrench roll. Five little ruler lines have been filed into the handle.
+**Front / ¾** — Casting ages for A, B and C are 23, 31 and 40. A neat tan line at the cuff, wet mechanic’s canvas worn pale at both knees, one spotless inspection glove. Turn to reveal the spoon holster sewn as carefully as the wrench roll. Five little ruler lines have been filed into the handle.
 
 **Expressions** — Listening for an invisible squeak · raised upper lip at an almost-right fit · a tiny conspiratorial nod when the absurd repair works.
 
@@ -82,7 +83,7 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 **B · Canal authority** — Wide low stance, a high foam-front cap and stiff square fishing bib with three float pockets.<br>
 **C · Shrimp whisperer** — High hunched shoulders, long neck, floppy brim and an ankle-length waterproof apron.
 
-**Front / ¾** — Late fifties. The shirt has a different shade of sun fade under every pocket flap. Polarized clip-ons flipped up over prescription lenses. In three-quarter view the brass cash box has a bubble level and a miniature porthole with one shrimp inside. The shrimp has a considerably better view of the canal than Walt.
+**Front / ¾** — Casting ages for A, B and C are 27, 45 and 69. The shirt has a different shade of sun fade under every pocket flap. Polarized clip-ons flipped up over prescription lenses. In three-quarter view the brass cash box has a bubble level and a miniature porthole with one shrimp inside. The shrimp has a considerably better view of the canal than Walt.
 
 **Expressions** — One eye on the bubble · a lavish welcome that ends at the eyebrows · an intimate sideways whisper toward the box.
 
@@ -100,7 +101,7 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 **B · Porch commissioner** — Short, strong arms, thick round glasses, low side bun, checkerboard sleeves rolled into two neat cylinders.<br>
 **C · Counter queen** — Long-legged forward stance, cropped waves, short boxy diner jacket and a stack of order pads at one hip.
 
-**Front / ¾** — Mid-forties. Sea-glass uniform with a wide cream collar, one stubborn streak of flour on her brow. In three-quarter view a pie server lives on the apron loop where a referee would keep a whistle. Permanent pie-tin circles on the fabric.
+**Front / ¾** — Casting ages for A, B and C are 36, 25 and 54. Sea-glass uniform with a wide cream collar, one stubborn streak of flour on her brow. In three-quarter view a pie server lives on the apron loop where a referee would keep a whistle. Permanent pie-tin circles on the fabric.
 
 **Expressions** — Chin tucked for close scrutiny · one cheek sucked in over a disputed landing · slow approving grin after the rider has already passed.
 
@@ -118,7 +119,7 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 **B · Wedding circuit** — Broad suit jacket, swooping forelock, narrow ankles, pointed two-tone deck shoes.<br>
 **C · Roadie faculty** — Compact athletic build, cropped hair, rolled uniform sleeves and a double strap crossing the chest.
 
-**Front / ¾** — Late thirties. Damp parade jacket over a bright hibiscus shirt and an adult’s very serious music-festival lanyard. The turn reveals one remaining gold shoulder fringe. Its twin has become the tassel on the fragile double-neck guitar’s case.
+**Front / ¾** — Casting ages for A, B and C are 26, 46 and 33. Damp parade jacket over a bright hibiscus shirt and an adult’s very serious music-festival lanyard. The turn reveals one remaining gold shoulder fringe. Its twin has become the tassel on the fragile double-neck guitar’s case.
 
 **Expressions** — Lips shaping the silent count-in · eyes shut in a solo nobody requested · mouth still open on the last note as he hears the gym sing it wrong.
 
@@ -136,7 +137,7 @@ For each sheet, draw the three candidate silhouettes in solid **#000000** agains
 **B · Station lifer** — Compact upright build, broad headphones, domed bald crown and a stiff waist-length rain shell.<br>
 **C · Rooftop tenor** — Long angular face, tiny ponytail, broad poncho falling in a triangle above narrow boots.
 
-**Front / ¾** — Early fifties. A worn station shirt, a sunglass tan and one theatrical rhinestone cuff from the motel karaoke finals. In profile show the left headphone cup rotated off the ear, listening for the actual sound of the lagoon. The other ear gets a spectacularly late backing track.
+**Front / ¾** — Casting ages for A, B and C are 24, 52 and 35. A worn station shirt, a sunglass tan and one theatrical rhinestone cuff from the motel karaoke finals. In profile show the left headphone cup rotated off the ear, listening for the actual sound of the lagoon. The other ear gets a spectacularly late backing track.
 
 **Expressions** — Tiny jaw shift hunting the signal · eyebrows climbing as the wrong program comes through · unmistakable delight on recognizing the intro.
 

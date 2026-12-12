@@ -48,8 +48,10 @@ From [draft 03, Who’s on the board?](https://github.com/kingmadellc/hurricanep
 
 ## Shared board detail · June wants to see the registration
 
-One inset shows the same electric surfboard in deck and low stern views. A graphite hull with a clipped tail carries a flush main battery and a low, unmistakable second battery behind the rear boot. Paint the extra pack like a tiny citrus crate, down to the oval fruit sticker reading **EXTRA JUICE**. Two big latches, a slim recessed charge strip and scuffed cream rails make the upgrade readable. Leave a gap between boot, pack and aft tow eye. The yellow line runs from the board to the sled. A narrow jet plume runs straight back under the rope while rail spray fans sideways. Keep the rider’s yellow belt tab visible. Jo’s signature goes on the underside.
+Both batteries, including the high-output towing pack, sit inside a graphite board with a clipped tail. The dark traction pad and cream stripe run uninterrupted past the rear boot. A pin-light in the mint rail and a flush service seam are the only clues up close. Put Paz’s tiny **EXTRA JUICE** sticker under the hatch where the next mechanic will find it. Jo’s signature goes on the underside.
 
-For the silhouette strip, reduce each solid #000000 rider to 64 pixels high on plain white. Hide boards and badges for the first comparison. Restore the boards for a second pass and check that the extra pack remains distinct from the rear foot. These are proposed checks for the selected CR-002 finish.
+From the stern a yellow line runs to the sled. A narrow white jet runs straight back under the line and rail spray fans sideways. Use the [Pink Flamingo keys](https://github.com/kingmadellc/hurricaneparty/blob/2dc8a7989ea19a94fb2c0e7747e876f03f4c2b9f/Design/Art-Direction.md) for equipment continuity. Give the three characters different stances on the same hardware.
+
+Compare the figures without the boards at 64 pixels high. Add the boards and repeat to check the low, uninterrupted tail outline.
 
 **Owner choice** · Which of A, B and C should lead the first ride, and which should be available alongside it?
