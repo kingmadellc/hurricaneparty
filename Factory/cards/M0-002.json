@@ -1,0 +1,7 @@
+{
+ "id":"M0-002","owner":"Build lead","base":"3b13037","canon":"02",
+ "hypothesis":"A clean UE project descriptor and telemetry contract pass portable structural checks.",
+ "prediction":0.9,"metric":"failed structural tests","target":0,
+ "acceptance":"Factory/tests/test_contracts.py. Engine build remains a separate Windows gate.",
+ "risk":"SDK availability","rollback":"Keep 3b13037 fixture","loop":"product","flag":"metadata","depends":["M0-001 open fixture"]
+}
