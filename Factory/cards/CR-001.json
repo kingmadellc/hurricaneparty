@@ -1,0 +1,7 @@
+{
+ "id":"CR-001",
+ "intent":"Preserve draft 02’s voice while giving Palmetto Key a six-storm memory and integrating Matt’s accepted R2–R6 and R8–R11.",
+ "outputs":["Design/HURRICANE-PARTY-Canon.md","Design/Canon-03-Changes.md","Review/builder/CR-001.md","DECISIONS.md","progress.md"],
+ "owner_review_questions":["Which merchant is funniest?","Which finale?","Which rider name?","What got worse since draft 02?"],
+ "status":"Pending owner"
+}
