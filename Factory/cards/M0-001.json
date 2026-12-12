@@ -1,0 +1,7 @@
+{
+ "id":"M0-001","owner":"Factory Engineer","base":"aad3ef8","canon":"02",
+ "hypothesis":"The portable fixture preserves every tick when gravity moves from a literal to data.",
+ "prediction":0.95,"metric":"different frames","target":0,
+ "acceptance":"Factory/tests/test_zero.py plus Blender one metre roundtrip, zero compiler warnings. Reject malformed inputs and halt on inhibit.",
+ "risk":"Platform and integration gaps","rollback":"Retain approved main","loop":"product","flag":"fixture-only","depends":[]
+}
