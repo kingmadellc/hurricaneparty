@@ -21,3 +21,5 @@
 2026-12-13 · CR-013 · Prepared three private [ocean treatments](Review/builder/CR-013.md#ocean-studies) and a Biscuit close-up. Checked registration of the Party layer and verified the packet checksums. No new selection or clearance recorded.
 
 2026-12-13 · CR-013-A-03 · Prepared the [muted Surf Club proof](Review/builder/CR-013.md#muted-surf-club) and a comparison for private review. Inspected the curls at 200% and verified the original board, Biscuit and float placement. The design remains private pending clearance.
+
+2026-12-13 · CR-013 · Prepared the private [Surf Club foam proof](Review/builder/CR-013.md#surf-club-foam) and a crest-only comparison. Checked both curls at 200%, compared both previews and verified the archive. Owner review and public clearance remain open.

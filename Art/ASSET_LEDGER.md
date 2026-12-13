@@ -120,3 +120,19 @@
 | Ledger.json | `e5a4e61afb38d881fd847ac0c9884e67a7489629a188c876ef176a3e7eb57e67` |
 | SHA256SUMS.txt | `c828e9f05aad75ebd37cbea5e49193d8759affcf07d77209bcfce9fa388f8423` |
 | Hurricane-Party-Surf-Club.zip | `fd4b3e728fbafe658a2c4e0b58377d6f28d858dbb29e1480eaf5a04e67fd85bb` |
+
+## CR-013 · Surf Club foam
+
+2026-12-13 · King Made · Private review. ImageGen supplied the wave studies. Codex drew the foam inside the existing Anton outlines. The private ledger includes the generation references and intermediate studies. See the [builder report](../Review/builder/CR-013.md#surf-club-foam).
+
+| File | SHA-256 |
+|---|---|
+| Crest-only.png | `a37b85fc3863d4c6802c991ded180e77bf7c0e9902e41053c1672b9a27aa9e26` |
+| Foam-detail.png | `fe9c66ea8c39e36e63fab49cfc90ad5ad3bd6508b2218f8de1d352d8c09e7e61` |
+| Preview.png | `31afab4d379476b948dc4f917203f9c614d429f646153410bb4b220af8d393a0` |
+| Surf-Club-Foam-transparent.png | `6e563bc9a998cfa69cc5e8b17fa35fa9139519bc6de6e0da46ebd4e4ce73d203` |
+| Surf-Club-Foam.png | `62c17f56680efaa113a68dce60b4cea8e99f114bfe81e791456463a353ae0b6b` |
+| Surf-Club-Foam.svg | `6f0071e50f1b300ac37d75059ed2fb36507251655b5971ef65ae5e7b497d1776` |
+| Ledger.json | `ae7393d33a8cda27baeee3b6f77b720c3e3248bb5d41100b867b02f238316e91` |
+| Hurricane-Party-Foam.zip | `27b54d88062c20ed480ac81db205f4e843661a60a146cf027448560292fb5ce8` |
+| SHA256SUMS.txt | `8a8212e510f219f5b178de75d85c3987b1bb0a8a1e96fb4728d5729bd98bfe89` |
