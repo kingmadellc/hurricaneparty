@@ -7,3 +7,5 @@
 2026-12-12 · Canon draft 02 responds to owner feedback with player-led stunts, an airboat rivalry and situational radio comedy. Checked phase, cast and mode coverage and whitespace. Chapel replay concept, humor, E10+ suitability and player response await review. M0 remains on hold.
 
 2026-12-12 · Owner approved draft 02 and plan. PR #1 merged. Began M0 with tests first, portable fixture, asset roundtrip and project scaffolding. [M0 report](Review/builder/M0.md) records eight passing checks, independent counterexamples, five-attempt batch stop and remaining infrastructure, source and target gates. No gameplay started.
+
+2026-12-13 · CR-012 · Prepared four private script proofs, compared registration and checked licenses for three typefaces. The fourth option uses one continuous stroke. [Builder report](Review/builder/CR-012.md) and file hashes only in the public draft. Stopped at the script review.
