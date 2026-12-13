@@ -17,3 +17,5 @@
 2026-12-13 · CR-013-A-01 · Owner approved the revised wordmark. Verified both PNGs, the Biscuit detail and provenance against the four recorded SHA-256 hashes. Checked the contents of the private approved archive byte for byte. No artwork changed. This closes the first deliverable.
 
 2026-12-13 · CR-013-A-02 · Built a separate Anton proof, compared Biscuit with sheet A and prepared a flat title and standalone icons. Verified equal surfboard side bearings, original vinyl layer hash, clear space and output sizes. [Production notes](Review/builder/CR-013.md#production-proof) cover the limits. The owner has the private search notes. Public clearance remains open.
+
+2026-12-13 · CR-013 · Prepared three private [ocean treatments](Review/builder/CR-013.md#ocean-studies) and a Biscuit close-up. Checked registration of the Party layer and verified the packet checksums. No new selection or clearance recorded.

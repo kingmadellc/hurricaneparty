@@ -84,3 +84,24 @@
 | Ledger.json | `e7fd39f55c9ac4dfda81164de101b765eb2149b58b064455c4dc17f5937a2e53` |
 | SHA256SUMS.txt | `1329620b9f4bb85687e5cac49d99e3c52488d6fe99700e6321a45972b6d628a6` |
 | Hurricane-Party-Production.zip | `5fadabde8b80dc5a942250170cb2a15eba0d2396e98f33cba707b72f34dffad6` |
+
+## CR-013 · Ocean studies
+
+2026-12-13 · King Made · Private review. ImageGen and Codex used the game’s Surge and Eye concept keys, Biscuit A and the prior production proof. Anton and Liberation Sans under SIL OFL 1.1. The [report](../Review/builder/CR-013.md#ocean-studies) covers the new treatments. The private ledger lists the sources, inspection images and outputs.
+
+| File | SHA-256 |
+|---|---|
+| A-Surge-transparent.png | `6e3e187b626a91bd27bff07ddaaa57babdd6d8e8a680b3a35e214fb4380f5597` |
+| A-Surge.png | `54327cca1dde69145107de07d43c18b626648914369874a8f1d23418aacfd429` |
+| A-Surge.svg | `e8801c66c430f7c32c46294e6472e9c41b77cdc91bf67873067dee9b5f30f964` |
+| B-Eye-transparent.png | `71fa3a186f8047551216f67459a6baa290701a4ce3f6d79d30ed75408939768d` |
+| B-Eye.png | `5efa2e17c1f90f9c66c6481414cefa499318d47aab4a9d37b6d7b14de60f447e` |
+| B-Eye.svg | `7e65c5d0d5b8ed0bd4e96c283dc17f486692057f49eee1614c268f54cf64e6f5` |
+| Biscuit.png | `e22cca30d3c9fb335094a12acb5819f8a0e17c62ab8137890c3533a9b660e2eb` |
+| C-Surf-Club-transparent.png | `05171d47ef076c92d8be08e591ca024edbf7949f22a76a5c6d49bf7058078c27` |
+| C-Surf-Club.png | `a2b0fdfa7de2843ab97990535553149b1e0480c8bed36a848f0153a405b4319c` |
+| C-Surf-Club.svg | `15322b5440e3aac2ab3227b345338e1c68a042a17266e6c82959ab1a80f91ad8` |
+| Compare.png | `7937be68ff7601c48ae4309b8b12f33d636f271f334e22102338815006f0926f` |
+| Ledger.json | `963f43a6bc5cf017287621072ac56ef3aa5d50b9bee950ac43055658684c01fc` |
+| SHA256SUMS.txt | `e1decec26df2800cdf0ce0714cc56d7a38eb9f6ab46eb86dce237a9391747e73` |
+| Hurricane-Party-Ocean.zip | `0a12cac6101fd7bd28a340a1db2f534513577bf6e4c472d7a9737468df5b6903` |
