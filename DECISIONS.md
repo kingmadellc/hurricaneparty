@@ -17,3 +17,5 @@
 2026-12-13 · CR-013-A-01 · The owner approved the revised Feather flick wordmark, closing CR-013-A. Use Hurricane-Party-A.png from the CR-013-A ledger as the reference for future title work. Keep the surfboard I, short-necked flamingo P, three feather tips on the y and Biscuit peeking across the full ledge of the C with nothing visible below his eyes. The earlier A.png is superseded. Artwork stays private pending clearance.
 
 2026-12-13 · CR-013-A-02 · The owner requested a cleaner production proof of the approved composition. The owner is undecided about commissioning a human artist, superseding the earlier assumption that a human redraw is mandatory. A human finish remains optional. Keep the artwork private pending trademark clearance.
+
+2026-12-13 · CR-013-A-03 · The owner selected Surf Club in muted apricot and sea glass, with slightly more definition in the curling waves. Keep the original Anton shapes, striped board, detailed Biscuit peek and glossy Party. The revised wave treatment awaits review.

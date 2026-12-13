@@ -105,3 +105,18 @@
 | Ledger.json | `963f43a6bc5cf017287621072ac56ef3aa5d50b9bee950ac43055658684c01fc` |
 | SHA256SUMS.txt | `e1decec26df2800cdf0ce0714cc56d7a38eb9f6ab46eb86dce237a9391747e73` |
 | Hurricane-Party-Ocean.zip | `0a12cac6101fd7bd28a340a1db2f534513577bf6e4c472d7a9737468df5b6903` |
+
+## CR-013 · Muted Surf Club
+
+2026-12-13 · King Made · Private review. ImageGen supplied the color study. Codex drew the wave paths within the original Anton outlines. The private ledger records the sources, working studies and files. See the [builder report](../Review/builder/CR-013.md#muted-surf-club).
+
+| File | SHA-256 |
+|---|---|
+| Compare.png | `dab5b0d9fc202b4195463d9a4da3dba24488ecc3c793cc24dc46a1de99cbffd0` |
+| Surf-Club-preview.png | `885e26f61ab2078d48d220e386c3c4863dee791d786b8c00bb9edbedfe15a183` |
+| Surf-Club-transparent.png | `cec71fb3e67a7694d491887c263841167684d7180760fc5e4711d4832ba952ab` |
+| Surf-Club.png | `b092282504d0d617092238cfa96e7570288c13de385e4da23ffc7379cfeec05c` |
+| Surf-Club.svg | `4bd15d92feeba8d120c7836edabcabd24341d73dd3f6876cd07b3a7826d16d8a` |
+| Ledger.json | `e5a4e61afb38d881fd847ac0c9884e67a7489629a188c876ef176a3e7eb57e67` |
+| SHA256SUMS.txt | `c828e9f05aad75ebd37cbea5e49193d8759affcf07d77209bcfce9fa388f8423` |
+| Hurricane-Party-Surf-Club.zip | `fd4b3e728fbafe658a2c4e0b58377d6f28d858dbb29e1480eaf5a04e67fd85bb` |
