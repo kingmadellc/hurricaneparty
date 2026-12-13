@@ -17,3 +17,22 @@
 | D.png | `2fe803db75cc2c7fbf814fddec414a1e5e4e2ab8d4ea3d317e348b63721c87e6` |
 
 [Script licenses and method](../Review/builder/CR-012.md). A–D are 1536 × 1024 studies. CR-012.png compares them. Review labels use Liberation Sans and Mono under SIL OFL 1.1. The private generation register includes source and intermediate hashes. This draft also records changes in DECISIONS.md, progress.md, this ledger and the builder report.
+
+## CR-013 · Private proof register
+
+2026-12-13 · King Made · ImageGen and Codex · review only. Original image model version and seed unavailable.
+
+| File | SHA-256 |
+|---|---|
+| A-white.png | `61eb527b9f38fc6c0d8255a3e383ef000ef6118d64f00a76a0167afb7fdecce5` |
+| A.png | `3610146ca887d204e3fb8b3f5852d45d1b80a43036f31ede8c011344fda6335b` |
+| B-white.png | `f1e6ab46dbf0b1bab9fc66fbef2e5c279e55d80dff5cff269c65e01e8759805b` |
+| B.png | `47803d120e016a6358dda050806559ba4a362fedbc0a97f5384fabfbc68fc97a` |
+| Biscuit.png | `204d317961772b408b32236b61f677ed515a4e34ba8520670668953f9ea0bbcb` |
+| C-white.png | `acf2f6d065715be8ef361ec910edeccf598f32a673ee1cca2df0ac62b4ccc09a` |
+| C.png | `affcf0bc10ab0050d5b206c106bf34cba622b99f556c451ab2f694bd4b759986` |
+| CR-013.png | `45549303ddfeb2e2fe9d80222322c9891e847d42e47d157b6db57ac5c5c2858d` |
+| D-white.png | `e364b1c146a293ed729db1a051b88c283da65cf96abc70dff2090a6f1e5a9729` |
+| D.png | `2698250a26643ccdc2c8554201df4cb9e973b376ee6de781196d49efc1603a0b` |
+
+[Builder report and drawing sources](../Review/builder/CR-013.md). Four generated vinyl layers and the CR-012 header form the color proofs. Each white proof uses the matching silhouette. CR-013.png is the comparison. Biscuit.png calls out the face in the C. Labels use Liberation Sans and Mono, SIL OFL 1.1. The owner packet includes Provenance.json with the input, candidate and output inventory. This branch adds the builder report and updates DECISIONS.md, progress.md and this ledger. No fonts or graphic assets are distributed in this draft.
