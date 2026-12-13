@@ -36,3 +36,14 @@
 | D.png | `2698250a26643ccdc2c8554201df4cb9e973b376ee6de781196d49efc1603a0b` |
 
 [Builder report and drawing sources](../Review/builder/CR-013.md). Four generated vinyl layers and the CR-012 header form the color proofs. Each white proof uses the matching silhouette. CR-013.png is the comparison. Biscuit.png calls out the face in the C. Labels use Liberation Sans and Mono, SIL OFL 1.1. The owner packet includes Provenance.json with the input, candidate and output inventory. This branch adds the builder report and updates DECISIONS.md, progress.md and this ledger. No fonts or graphic assets are distributed in this draft.
+
+## CR-013-A · Feather flick revision
+
+2026-12-13 · King Made · Private owner review. ImageGen revised only the isolated Biscuit artwork. Codex placed it in the original A layout. The callout uses Liberation Sans under SIL OFL 1.1. The private Provenance.json lists input, intermediate, review and output images. See the [builder report](../Review/builder/CR-013.md#owner-selection-and-revision).
+
+| File | SHA-256 |
+|---|---|
+| Biscuit-detail.png | `822df3de10bc2eb2e1c0a164d7f8cc7e4ab8c60e05cbbe94d8b028519442e452` |
+| Hurricane-Party-A-white.png | `f2f0f75827783538b9163d5bd828f8e2d2cd9283d69d383cde950d55111afe42` |
+| Hurricane-Party-A.png | `34a6500ed9a883f8da7945b100191623bd0ccf73e42a750fa5db264af2e250da` |
+| Provenance.json | `7e7887a9693c88704fab711691ae482b8f04340a90b5418e5c1ff0d264d1bfc7` |

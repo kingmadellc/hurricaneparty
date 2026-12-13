@@ -11,3 +11,5 @@
 2026-12-13 · CR-012 · Prepared four private script proofs, compared registration and checked licenses for three typefaces. The fourth option uses one continuous stroke. [Builder report](Review/builder/CR-012.md) and file hashes only in the public draft. Stopped at the script review.
 
 2026-12-13 · CR-013 · Prepared four private float studies, four one-color proofs and a separate Biscuit callout. Rechecked board registration and reviewed the title at 200%. See the [builder report](Review/builder/CR-013.md) for measurement limits. Stopped after the first deliverable for owner selection.
+
+2026-12-13 · CR-013-A · Prepared the owner's selected A with a lower, wider Biscuit, a matching white proof and a separate callout. Compared both proofs with their originals and inspected the C at 200%. All pixel changes fall within the cameo area. The revised peek awaits owner review.

@@ -11,3 +11,5 @@
 2026-12-13 · CR-012 · Preserve the approved stacked title and surfboard I. Compare only the Party script. The owner welcomes AI-generated work and handles trademark and copyright matters. Keep artwork private pending clearance. The follow-up float brief uses the surf-shop shapes and enamel weight.
 
 2026-12-13 · CR-013 · The owner chose the outward-facing flamingo P from the second study as a starting point. Shorten its neck, finish the compact y with a tail or feet and replace the bow tie with Biscuit’s face. The four studies are under review. The brief assigns the final vector redraw to a human letterer and requires a trademark check before public use. The owner handles trademark and copyright matters. Neither redraw nor clearance has taken place.
+
+2026-12-13 · CR-013-A · The owner selected A, Feather flick, ending the four-way review in CR-013. Keep the short flamingo neck and feather tips. Widen Biscuit to span the lower ledge of the C and lower him until only his eyes and the top of his head show.
