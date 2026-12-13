@@ -39,7 +39,7 @@
 
 ## CR-013-A · Feather flick revision
 
-2026-12-13 · King Made · Private owner review. ImageGen revised only the isolated Biscuit artwork. Codex placed it in the original A layout. The callout uses Liberation Sans under SIL OFL 1.1. The private Provenance.json lists input, intermediate, review and output images. See the [builder report](../Review/builder/CR-013.md#owner-selection-and-revision).
+2026-12-13 · King Made · Owner approved the revised wordmark for private studio use. The reference is **Hurricane-Party-A.png**. ImageGen revised only the isolated Biscuit artwork. Codex placed it in the original A layout. The callout uses Liberation Sans under SIL OFL 1.1. The private Provenance.json lists input, intermediate, review and output images. See the [builder report](../Review/builder/CR-013.md#owner-selection-and-revision).
 
 | File | SHA-256 |
 |---|---|
@@ -47,3 +47,40 @@
 | Hurricane-Party-A-white.png | `f2f0f75827783538b9163d5bd828f8e2d2cd9283d69d383cde950d55111afe42` |
 | Hurricane-Party-A.png | `34a6500ed9a883f8da7945b100191623bd0ccf73e42a750fa5db264af2e250da` |
 | Provenance.json | `7e7887a9693c88704fab711691ae482b8f04340a90b5418e5c1ff0d264d1bfc7` |
+
+## CR-013-A · Private production proof
+
+2026-12-13 · King Made · ImageGen and Codex. The [production notes](../Review/builder/CR-013.md#production-proof) describe the registered vinyl source, Anton outlines, character comparison, new paths and small-size checks. Anton and Liberation Sans are licensed under SIL OFL 1.1. The archive includes the original approved reference and vinyl layer. Its private ledger records sources, inspection files and outputs. No artwork, search report or font binary is published in the draft.
+
+| File | SHA-256 |
+|---|---|
+| Biscuit-check.png | `790336bb3fbeb5fc2a9090aad105a866f77233fca61719c8dada9d32ce1e2eeb` |
+| HURRICANE-Anton.svg | `8dec7502e32774d8827d4bfa2463450afb9713cca37a75d72fe469bd083c081c` |
+| Hurricane-Party-black.png | `b4d2e53938aba9525ae4a2898997e2ff4b2ee11b4770b935eca27c8d35c0e5a9` |
+| Hurricane-Party-display.png | `30409a244449fabe09ee58865e54773f44a0b63a40178ce032cbbed52858c3a4` |
+| Hurricane-Party-display.svg | `4643414e93830f6b9c6de35b981dd33f222ab36084bedd9d501aea5051109e7f` |
+| Hurricane-Party-flat-black.png | `5bd95bb80d4144e8b06d3184f9ede8ee6148e07679f0fa22260623a6f0f830f8` |
+| Hurricane-Party-flat.png | `4e20ebcd03eee1371193c41bebc944037e99040eab67f8ebc05ba7d03d62d77b` |
+| Hurricane-Party-flat.svg | `72bd8fcf5529f9aadc66841dc42ffa0d3ca4c76ca987ba4c3b09938bbe811d9f` |
+| Hurricane-Party-one-ink.svg | `f373c1bc3aa340c8309f14162f275c6a657fe6762303de082b3f1d977f50355f` |
+| Hurricane-Party-preview.png | `49d639a3ab7b09bdaa2929e2a018144634243e589ce507f9b722c6a07e8518f5` |
+| Reference/Approved-A.png | `34a6500ed9a883f8da7945b100191623bd0ccf73e42a750fa5db264af2e250da` |
+| Reference/Party-vinyl.png | `e290a7118f8fd5a79cc3d3d96d94a7c80371fcb2aef40e4bf78b25f8102e9ceb` |
+| Small-sizes.png | `483939d9766028ffa4e24739ea603078ed63e104711cc3298a0752b83a34b2a5` |
+| Small/Board-16.png | `0ab619f0955a001e4701ff39a6d4d4ff69168b17c4225f0f302f3f2b9e96cd15` |
+| Small/Board-16.svg | `778f36358f3fb893616907f6772114fd11ce5d7efd8d08e6b472bde9524ebd47` |
+| Small/Board-32.png | `605b7cd2e4c89622420d0e4f84a1e8111ccb81b012e53e65f62bba7275c4409c` |
+| Small/Board-32.svg | `6551ab931ef71dfd77fa1f2eb2338d9e2052bfdcc6714f4459be2522fab2b727` |
+| Small/Board-64.png | `e0c5bad62d317335537f0523c77e20090ffecc700ba8e507cf923ed8529f0a03` |
+| Small/Board-64.svg | `967e24e119db44ab7a605f6604c218a55f793dc508d5b1cbb26d3135cc333990` |
+| Small/Party-32w.png | `7911e1c99cd9ba959bb892db5c6e351702b3ec7d3b21c61b46640ead77328377` |
+| Small/Party-32w.svg | `b899b001bfb33c8e3c658152071b7ba8eb6f86f2b9142e097522f0870fb04429` |
+| Small/Party-48w.png | `26d937d913131bf7d3d96aaa66cf46a0b14fcfcedeb1b933f659f203877b849a` |
+| Small/Party-48w.svg | `489f0cc8b9ce6258491cf099938a0be383f4c802f63199c600b19ef960d3aea9` |
+| Small/Party-64w.png | `99338f82a024213cb6166b5d76e6d164da88b768afae169c8a05c1378987ecc7` |
+| Small/Party-64w.svg | `a33a0240eb136acbb930a265e992937966e704dcaf1ae6e24e39e20e9e6c88b8` |
+| Small/Party-96w.png | `f855f731dcd6177fe015b707904bc43686231d95bbb474e87c5a87b1b8b70fa1` |
+| Small/Party-96w.svg | `78bc86adcae1853861099bf3d8736a50189c2b03a68e37d5702591d2e14ca511` |
+| Ledger.json | `e7fd39f55c9ac4dfda81164de101b765eb2149b58b064455c4dc17f5937a2e53` |
+| SHA256SUMS.txt | `1329620b9f4bb85687e5cac49d99e3c52488d6fe99700e6321a45972b6d628a6` |
+| Hurricane-Party-Production.zip | `5fadabde8b80dc5a942250170cb2a15eba0d2396e98f33cba707b72f34dffad6` |

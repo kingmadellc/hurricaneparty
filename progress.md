@@ -13,3 +13,7 @@
 2026-12-13 · CR-013 · Prepared four private float studies, four one-color proofs and a separate Biscuit callout. Rechecked board registration and reviewed the title at 200%. See the [builder report](Review/builder/CR-013.md) for measurement limits. Stopped after the first deliverable for owner selection.
 
 2026-12-13 · CR-013-A · Prepared the owner's selected A with a lower, wider Biscuit, a matching white proof and a separate callout. Compared both proofs with their originals and inspected the C at 200%. All pixel changes fall within the cameo area. The revised peek awaits owner review.
+
+2026-12-13 · CR-013-A-01 · Owner approved the revised wordmark. Verified both PNGs, the Biscuit detail and provenance against the four recorded SHA-256 hashes. Checked the contents of the private approved archive byte for byte. No artwork changed. This closes the first deliverable.
+
+2026-12-13 · CR-013-A-02 · Built a separate Anton proof, compared Biscuit with sheet A and prepared a flat title and standalone icons. Verified equal surfboard side bearings, original vinyl layer hash, clear space and output sizes. [Production notes](Review/builder/CR-013.md#production-proof) cover the limits. The owner has the private search notes. Public clearance remains open.

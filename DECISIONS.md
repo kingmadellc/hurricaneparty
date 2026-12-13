@@ -13,3 +13,7 @@
 2026-12-13 · CR-013 · The owner chose the outward-facing flamingo P from the second study as a starting point. Shorten its neck, finish the compact y with a tail or feet and replace the bow tie with Biscuit’s face. The four studies are under review. The brief assigns the final vector redraw to a human letterer and requires a trademark check before public use. The owner handles trademark and copyright matters. Neither redraw nor clearance has taken place.
 
 2026-12-13 · CR-013-A · The owner selected A, Feather flick, ending the four-way review in CR-013. Keep the short flamingo neck and feather tips. Widen Biscuit to span the lower ledge of the C and lower him until only his eyes and the top of his head show.
+
+2026-12-13 · CR-013-A-01 · The owner approved the revised Feather flick wordmark, closing CR-013-A. Use Hurricane-Party-A.png from the CR-013-A ledger as the reference for future title work. Keep the surfboard I, short-necked flamingo P, three feather tips on the y and Biscuit peeking across the full ledge of the C with nothing visible below his eyes. The earlier A.png is superseded. Artwork stays private pending clearance.
+
+2026-12-13 · CR-013-A-02 · The owner requested a cleaner production proof of the approved composition. The owner is undecided about commissioning a human artist, superseding the earlier assumption that a human redraw is mandatory. A human finish remains optional. Keep the artwork private pending trademark clearance.
