@@ -1,0 +1,20 @@
+{
+  "id": "CR-010",
+  "intent": "Draw 12 original grayscale wordmarks for Hurricane Party and let the owner choose three for color development. Start from the mechanics and physical lettering of Palmetto Key.",
+  "base": "7663697049709472114e2417c796a768ce9cda39",
+  "stage": "Concept sheet only",
+  "outputs": [
+    "Art/Concept/brand/wordmark-02/concepts-sheet.png",
+    "Art/ASSET_LEDGER.md",
+    "Review/builder/CR-010.md",
+    "DECISIONS.md",
+    "progress.md"
+  ],
+  "checks": [
+    "Twelve numbered designs with a one-sentence premise and at least six grounded in play.",
+    "Compare the same drawn geometry at headline scale and 32 pixels in height.",
+    "Check the rendered sheet for spelling, cropping and grayscale. Preserve the six rejected CR-007 marks and the earlier standalone exploration outside this round."
+  ],
+  "owner_review_questions": ["Which three numbered concepts should enter the color round?"],
+  "hold": "Await the owner selection before developing finalists. Pause again after the color round. No game, workflow, release or spending changes."
+}
