@@ -8,4 +8,6 @@
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
 
+2026-12-13 · OPS-001 · CR-013-A-04 and CR-013-A-05 were stamped in UTC as 2026-12-14. Both occurred on 2026-12-13 Pacific time (America/Los_Angeles). The original entries retain their timestamps.
+
 2026-12-12 · CR-009 · Matt challenged the upstairs water source and asked for the latest wardrobe throughout. Keep the upper deck rain-wet and put a wood trolley ramp between the flights. Kip’s wake reaches only its foot. Matt approved the revised visual direction. Full first-M1 scene brief awaits sign-off. Keep the existing technical checks and gates.
