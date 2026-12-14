@@ -8,6 +8,8 @@
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
 
+2026-12-13 · OPS-001 · CR-013-A-04 and CR-013-A-05 were stamped in UTC as 2026-12-14. Both occurred on 2026-12-13 Pacific time (America/Los_Angeles). The original entries retain their timestamps.
+
 2026-12-12 · CR-003 · Matt requested cast concepts using draft 03. Open choices include the visual treatment from CR-002 and the defaults for Frankie, Kip, Biscuit and the three rider looks.
 
 2026-12-12 · CR-003 · Matt chose D storm lighting, B weathered surfaces and A wave shapes. He requested the auxiliary battery integrated inside the e-surf deck. A continuous traction surface with a flush service seam replaces the strapped module. Final art remains subject to owner review.
