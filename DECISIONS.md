@@ -8,4 +8,6 @@
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
 
+2026-12-13 · OPS-001 · CR-013-A-04 and CR-013-A-05 were stamped in UTC as 2026-12-14. Both occurred on 2026-12-13 Pacific time (America/Los_Angeles). The original entries retain their timestamps.
+
 2026-12-12 · CR-008 · For owner review. Choose a voice for Frankie, judge the 20 priority reads against footage, and choose one of three original six-note all-clear sketches. Keep ignition to rumble clear for five seconds. No casting or licensing decision.
