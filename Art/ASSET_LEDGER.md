@@ -172,3 +172,22 @@
 | Ledger.json | `8425a0790f7cfb10e6cadfc59c73903f7257726134df01181038c3697136e829` |
 | SHA256SUMS.txt | `03852f840616ac83436776bd251a25ca8a8531d97579286a0bb5c5ab05b84a15` |
 | Hurricane-Party-CR013.zip | `2d59eef20adcf4f999098c8ce40d38c190d2ccba52810f719934098048ed82f2` |
+
+## CR-013-A-05 · Approved white master
+
+2026-12-14 · King Made · Owner approved the white master. The private packet preserves the seven White files and Party.png from CR-013-A-04 byte for byte. The ledger and approval note record the selection. See the [builder report](../Review/builder/CR-013.md#approved-white-master).
+
+| File | SHA-256 |
+|---|---|
+| HP-White-128.png | `190ade5f3f6789638eeede440818ff62bc58043aa43b4ace4e4de531122b1d0c` |
+| HP-White-32.png | `635756d6b83798508739be03c181e0fe9f64886401e5cc2fd88973137b9815f0` |
+| HP-White-height-128.png | `7dee2d5236fbf1ac9ef5a129b216502acb4d52c4c5d04d321d8e4051cfedd760` |
+| HP-White-height-32.png | `2d037c0da89c0eb6414715219b67cfefabe3ba7157b3cb2f9f25773e9401f8b8` |
+| HP-White-transparent.png | `2bed410aae020f23cc82b66011849573085920dc8419c0de3690ab4668762805` |
+| HP-White.png | `317ea8e1a4381c9e743d2f674c5d67cfcb504692c4ff0371ed4456be067550ba` |
+| HP-White.svg | `4e4dd2ce8281dd994015243781041f85985473e07cd81a91233211c03a4c643b` |
+| Party.png | `8be19dfa2c20d6b550bd65897872d0a2ed5e71532d0e909d80d465a82fe79029` |
+| Ledger.json | `5a6f026e51deed446497730a587b9da73df2685c31572c9f7e2eca5cfc4510d3` |
+| APPROVAL.md | `b3c2b4e8b97a3f1710b4ab1ddd81c3e174f4f7f3fbab331bb67d34ba6aedfaed` |
+| SHA256SUMS.txt | `be6f8906c1a37823cec58ab1b1aa4d5f53046764cf6eb0563de2d46baad97c12` |
+| Hurricane-Party-White.zip | `3ea23840d7f024f5baebc59fad9898b6afa9d574024f1645aea5fc44f0a6639b` |
