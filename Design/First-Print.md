@@ -1,6 +1,6 @@
 # First Print · the first minute on the board
 
-**Working M1 brief** · 12 December 2026 · [Storyboard](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/README.md) · [Original measurements](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/Greybox.md) · [Factory Zero status](../Review/builder/M0-Restart.md)
+**Working M1 brief** · 2026-12-12 · [Storyboard](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/README.md) · [Original measurements](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/Greybox.md) · [Factory Zero status](../Review/builder/M0-Restart.md)
 
 **Will a rider who already made the easy exit turn around for a better picture?**
 
