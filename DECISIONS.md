@@ -8,6 +8,8 @@
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
 
+2026-12-13 · OPS-001 · CR-013-A-04 and CR-013-A-05 were stamped in UTC as 2026-12-14. Both occurred on 2026-12-13 Pacific time (America/Los_Angeles). The original entries retain their timestamps.
+
 2026-12-12 · D005 · Owner replied “proceed” after the request to resume at no more than five additional attempts and USD 0 additional spend. Resume bounded M0 engineering preparation under that ceiling. The M0-004 factory card uses the smaller three-execution limit. D004’s independent review and target gates remain. This does not authorize accounts, installation, paid compute, release, or gameplay.
 
 2026-12-12 · D006 · Owner explicitly approved publishing the prepared M0-004 patch as a draft PR. This releases its publication hold only. Merge, Factory Zero acceptance, gameplay, accounts, installations, spending and release remain subject to their existing gates.
