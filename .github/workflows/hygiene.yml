@@ -1,0 +1,23 @@
+name: Repository hygiene
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  conventions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test title and date rules
+        run: python3 -m unittest discover -s .github/scripts
+      - name: Check PR title and decision dates
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          TZ: America/Los_Angeles
+        run: python3 .github/scripts/hygiene.py

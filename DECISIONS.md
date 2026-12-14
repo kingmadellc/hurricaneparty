@@ -8,6 +8,8 @@
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
 
+2026-12-13 · OPS-001 · CR-013-A-04 and CR-013-A-05 were stamped in UTC as 2026-12-14. Both occurred on 2026-12-13 Pacific time (America/Los_Angeles). The original entries retain their timestamps.
+
 2026-12-12 · CR-002 · Matt rejected glossy, cheerful promotional staging and doll-like rider styling. Use a grounded chase view, physical effort and weathered equipment. Keep the absurdity in the setting. Open decision — choose one SURGE direction before phase keys, then review keys before M4 adoption.
 
 2026-12-12 · CR-002 equipment · Matt specified self-propelled e-surf with an extra high-output battery for towing and requested a wardrobe revision. Proposed a tail-mounted tow eye and asymmetric full-length surf suit.
