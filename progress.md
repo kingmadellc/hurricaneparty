@@ -23,3 +23,5 @@
 2026-12-13 · CR-013-A-03 · Prepared the [muted Surf Club proof](Review/builder/CR-013.md#muted-surf-club) and a comparison for private review. Inspected the curls at 200% and verified the original board, Biscuit and float placement. The design remains private pending clearance.
 
 2026-12-13 · CR-013 · Prepared the private [Surf Club foam proof](Review/builder/CR-013.md#surf-club-foam) and a crest-only comparison. Checked both curls at 200%, compared both previews and verified the archive. Owner review and public clearance remain open.
+
+2026-12-14 · CR-013-A-04 · Prepared the [white, apricot and Surge proofs](Review/builder/CR-013.md#white-apricot-and-surge) with a longer continuous y loop. Checked the lighting, character silhouette, both small sizes and source registration. Verified the private files and archive. Owner review remains open.

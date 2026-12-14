@@ -136,3 +136,39 @@
 | Ledger.json | `ae7393d33a8cda27baeee3b6f77b720c3e3248bb5d41100b867b02f238316e91` |
 | Hurricane-Party-Foam.zip | `27b54d88062c20ed480ac81db205f4e843661a60a146cf027448560292fb5ce8` |
 | SHA256SUMS.txt | `8a8212e510f219f5b178de75d85c3987b1bb0a8a1e96fb4728d5729bd98bfe89` |
+
+## CR-013-A-04 · White, apricot and Surge
+
+2026-12-14 · King Made · Private review. ImageGen supplied the storm painting and vinyl revisions. Codex assembled the marks from the existing Anton outlines, a flat Biscuit and the shared Party layer. The private ledger tracks source files, intermediate studies, palette and verification. See the [builder report](../Review/builder/CR-013.md#white-apricot-and-surge).
+
+| File | SHA-256 |
+|---|---|
+| Actual-sizes.png | `994ec4fcd7230bd69ff883b5fe47b312c9779601ce89bb19cd862e615ce75bdc` |
+| Apricot/HP-Apricot-128.png | `82b2f3978beb1075890faf3c6ecc10666682918b6945f298836e48e64e77146d` |
+| Apricot/HP-Apricot-32.png | `bee55c3f7a58f9babc0ba259e6a5358f6aa1e35f19bb48944b5e8aef1585813e` |
+| Apricot/HP-Apricot-height-128.png | `6b1c77578345e89112bd1a2a6ad035c945bf264d9d5ab67c5b150f03ef861ca9` |
+| Apricot/HP-Apricot-height-32.png | `d2471ed1bb79ed0edcc157d19a3442574810a7f0ca77df4c5ab1e63f420f95f8` |
+| Apricot/HP-Apricot-transparent.png | `d39d923e28329cb9f52db9f1e2dce0b15ff9b505487c5ae4d1ae1355b66618c3` |
+| Apricot/HP-Apricot.png | `803a1c9b18217e4fce1eec3c3d4cb8bfc22f5a5859d613df872ee0328e624740` |
+| Apricot/HP-Apricot.svg | `268866c9abac4f4acf4515d7d394f7bb424f3b71794b37593db3957e6dcc27ed` |
+| Biscuit.png | `ae4b0a8984299de3012397cee2af0c06a4b9f0ef52bc7e81c7e60cbe4ab119f8` |
+| Comparison.png | `8990072898a8628f420f74643ffd0a02aa4a6bf9046de6fa945ac0a7a26be6da` |
+| Party-black.png | `c647bf93cc3758b90ba6557bf28e97d8068f56a91df8cc654747a163d8422af5` |
+| Party.png | `8be19dfa2c20d6b550bd65897872d0a2ed5e71532d0e909d80d465a82fe79029` |
+| Surge/HP-Surge-128.png | `c5ea0f085eccd5870d78e4a286e01f3a6aef44e9e929f25f96c7e7d9f2ed6191` |
+| Surge/HP-Surge-32.png | `7e2c9a7f5ff35bd0878de078bde1e8f1ab4a26ec8bf001c6b4766547612dc0a1` |
+| Surge/HP-Surge-height-128.png | `23af849e38239f92d9f0d71af320ea4a3d5bf078bf186acd3fbbf615d899766d` |
+| Surge/HP-Surge-height-32.png | `3147a776c883678b254bff5ccd778acf708432eaea74bf70ce93aec6fd7d4b04` |
+| Surge/HP-Surge-transparent.png | `a45159a2f089b3c2a31fdbf69bf4c630daa573caff075ce43dc6e3cc95a579da` |
+| Surge/HP-Surge.png | `bdf66117366d01dd93a3af33f0a098471adda26160b94e9a06d3ca49f45b7edc` |
+| Surge/HP-Surge.svg | `be13dc869a3d69f1935d292235c2926410478dbfe0450c538d87d33f212cf85c` |
+| White/HP-White-128.png | `190ade5f3f6789638eeede440818ff62bc58043aa43b4ace4e4de531122b1d0c` |
+| White/HP-White-32.png | `635756d6b83798508739be03c181e0fe9f64886401e5cc2fd88973137b9815f0` |
+| White/HP-White-height-128.png | `7dee2d5236fbf1ac9ef5a129b216502acb4d52c4c5d04d321d8e4051cfedd760` |
+| White/HP-White-height-32.png | `2d037c0da89c0eb6414715219b67cfefabe3ba7157b3cb2f9f25773e9401f8b8` |
+| White/HP-White-transparent.png | `2bed410aae020f23cc82b66011849573085920dc8419c0de3690ab4668762805` |
+| White/HP-White.png | `317ea8e1a4381c9e743d2f674c5d67cfcb504692c4ff0371ed4456be067550ba` |
+| White/HP-White.svg | `4e4dd2ce8281dd994015243781041f85985473e07cd81a91233211c03a4c643b` |
+| Ledger.json | `8425a0790f7cfb10e6cadfc59c73903f7257726134df01181038c3697136e829` |
+| SHA256SUMS.txt | `03852f840616ac83436776bd251a25ca8a8531d97579286a0bb5c5ab05b84a15` |
+| Hurricane-Party-CR013.zip | `2d59eef20adcf4f999098c8ce40d38c190d2ccba52810f719934098048ed82f2` |

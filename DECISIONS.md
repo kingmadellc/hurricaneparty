@@ -19,3 +19,5 @@
 2026-12-13 · CR-013-A-02 · The owner requested a cleaner production proof of the approved composition. The owner is undecided about commissioning a human artist, superseding the earlier assumption that a human redraw is mandatory. A human finish remains optional. Keep the artwork private pending trademark clearance.
 
 2026-12-13 · CR-013-A-03 · The owner selected Surf Club in muted apricot and sea glass, with slightly more definition in the curling waves. Keep the original Anton shapes, striped board, detailed Biscuit peek and glossy Party. The revised wave treatment awaits review.
+
+2026-12-14 · CR-013-A-04 · The owner superseded the sunset and curling waves in CR-013-A-03. Use solid white and apricot #FFDA90 for the master and reserve the indigo sky with rising jade floodwater for the title screen. Keep the striped cream board and simplify Biscuit to a flat silhouette. The owner confirmed the continuous joins on the P and y of the final inflatable direction, then requested a slightly deeper y loop and a check of the lighting across the word. The longer loop and three treatments await review. Artwork stays private.
