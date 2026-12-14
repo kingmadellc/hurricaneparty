@@ -8,6 +8,8 @@
 
 2026-12-12 · D004 · Owner approved proceeding with the plan including draft 02 after D003. D001 planning hold released for M0 only. Independent review and target gates remain. No paid compute or account changes.
 
+2026-12-13 · OPS-001 · CR-013-A-04 and CR-013-A-05 were stamped in UTC as 2026-12-14. Both occurred on 2026-12-13 Pacific time (America/Los_Angeles). The original entries retain their timestamps.
+
 2026-12-12 · CR-005 · Matt requested rider-scale props, vehicle directions and twelve new cargo candidates. Respect the concealed second battery and French bulldog A. Treat the season-two hero refit separately from the extra airboat in storm four. A sample badge name on the wrap leaves the rider name open.
 
 2026-12-12 · CR-005 · Matt selected C · Twin Fin. Retain the split tail around the recessed drive, chevrons, flat deck and hidden battery. Matt declined all six illustrated finishes. Keep the first set in studies and apply the next material tests to Twin Fin.
