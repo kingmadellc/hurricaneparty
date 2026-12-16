@@ -4,22 +4,26 @@
 
 ## Codex handoff
 
+Give the Codex session on the build PC this instruction.
+
+> Use the Distribution guide on kingmadellc/hurricaneparty main to publish my original Build 6 privately, return the verified link and wire the same check into future successful builds.
+
+Read the guide and run these scripts from a separate checkout of main if the original working tree has local changes. Keep that checkout separate from the playable source and its revision.
+
 Locate the original Hurricane Party project on this PC. Preserve local changes. Inventory existing launch-tested Windows packages, starting with Build 6. Use the original source revision or a reproducible hash of the source snapshot for each. Never label a different prototype or this public engineering shell as a playable. If the original revision cannot be established, report the gap.
 
 For each package, use an isolated output folder. Check that it contains only the game files and required runtime dependencies. Exclude logs, saves, crash dumps, private keys, environment files, editor caches, source and personal data. Create a ZIP of the complete output outside the checkout. **Launch the game from a clean extraction and reach gameplay.** Inspect the archive and record the exact internal path to the launcher, with forward slashes. Stop on a failed smoke test.
 
 ## One-time setup
 
-Use Python 3.11 or newer and GitHub CLI authenticated on github.com as the repository owner. Check the current login first. If the dedicated repository is absent, use the owner-authorized creation command once. An account that lacks creation rights must stop at this point.
+Install Python 3.11 or newer and GitHub CLI on both PCs. On the build PC, sign in to github.com as the repository owner. Run this command from the root of the checkout containing this guide.
 
 ```powershell
-gh api user --jq .login
-gh repo view kingmadellc/hurricaneparty-builds --json nameWithOwner,visibility
-# Only if missing, as kingmadellc
-gh repo create kingmadellc/hurricaneparty-builds --private --add-readme
+python Distribution/builds.py setup
+if ($LASTEXITCODE -ne 0) { throw 'Private setup failed.' }
 ```
 
-Check that the owner, name and private visibility are correct. No public fallback is allowed. Keep the private repository private and restrict write access to trusted publishers.
+Setup checks the signed-in owner, repository name and private visibility. Only a 404 on the repository lookup triggers a private creation attempt. The first run may print that 404 before the success message. Setup leaves an existing repository unchanged. If GitHub denies access, stop and check the owner's GitHub CLI permissions. Keep the repository private and restrict write access to trusted publishers.
 
 ## Post-build step
 
@@ -39,7 +43,17 @@ The publisher checks the destination, creates a new draft identified by build, r
 
 ## On the second PC
 
-Sign in to the same private repository. Open Releases and download the attached Windows ZIP plus SHA256SUMS.txt. Skip GitHub's generated source-code archives. For multipart builds, download all numbered parts to one folder and use 7-Zip's Combine files action on .001 to restore the ZIP. Verify with Get-FileHash -Algorithm SHA256, extract everything and launch the same file. Confirm the expected build number with the build PC offline. Verify anonymous access is denied. A passing local simulation alone cannot certify these steps.
+Sign in with GitHub CLI using an account with read access to the private repository. From the root of a checkout containing this guide, run the following for Build 6.
+
+```powershell
+python Distribution/builds.py get 6
+```
+
+The command selects a published Windows release for that build, joins any numbered parts and checks the ZIP against the release tag and full SHA-256. If there are multiple matches, add `--tag` followed by the exact tag from the publisher's link. Drafts and prereleases are excluded.
+
+The verified ZIP goes to `$HOME\Downloads`. To change the folder, add `--output` followed by an unused directory path. Choose an NTFS volume with space for two copies of a multipart build. Existing files are never replaced. The command leaves extraction and launch to you.
+
+For the live test, extract everything and run the same launcher. Confirm the expected build number and reach gameplay with the build PC offline. Verify anonymous access to the release is denied. Record the results privately.
 
 ## Tests
 
