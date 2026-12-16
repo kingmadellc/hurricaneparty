@@ -69,6 +69,11 @@ Matt's own words from playing the latest build on his PC, recorded live and uned
 - Customize your character in the settings menu: everything from hair to facial features to piercings and tattoos to clothing.
 - Over time, add a system for unlocking new gear that you find throughout the world.
 
+## 13. Start screen background image looks too AI
+
+- The start screen background image looks way too much like AI.
+- Tone it down a little bit. Make it look more realistic, not so fake.
+
 ---
 
 *Source: Matt's live dictation after playing the latest build on his PC, Dec 15, 2026. He asked that this be documented and put on GitHub so Codex and his other agents can read it.*
