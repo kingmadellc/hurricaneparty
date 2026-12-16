@@ -1,5 +1,7 @@
 # First floor. Second floor. Airspace.
 
+> **Earlier composition study.** Preserve framing and route ideas. [Build 8](../../../Design/Build8/README.md) governs Rae’s current outfit and animation. Biscuit is available at the first dock before the chapel run.
+
 **CR-009 · 12 boards · One playable minute** · [Greybox brief](Greybox.md) · [Frankie’s cue sheet](https://github.com/kingmadellc/hurricaneparty/blob/54d3812b7325464e1727e386fcfee45220a154d0/Design/Frankie-Lines.md)
 
 AI-generated · concept only · not for shipping

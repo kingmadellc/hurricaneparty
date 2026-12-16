@@ -1,5 +1,7 @@
 # Under the bell
 
+> **Earlier composition study.** Preserve framing and route ideas. [Build 8](../../../Design/Build8/README.md) governs Rae’s current outfit and animation. Biscuit is available at the first dock before the chapel run.
+
 **CR-006 · Selected camera A, revised to a chase** · AI-generated · concept only · not for shipping
 
 The guitar gets a head start. Follow the two amber necks up to the reaching hand, along the rider’s back and out to Biscuit in the spray. The Pink Flamingo bell still frames the shot. Matt approved the water-contact direction after the staged portrait, airborne and wardrobe trials.

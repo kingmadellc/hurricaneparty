@@ -1,0 +1,67 @@
+{
+  "handoff": {
+    "path": "Design/Build8/README.md",
+    "record": "OPS-007",
+    "sha256": "3e366f765fd4ce73fa3557f49a64e61a20db0a71072cfdc581908048d6129536"
+  },
+  "canon": {
+    "path": "Design/HURRICANE-PARTY-Canon.md",
+    "record": "OPS-007",
+    "sha256": "e238d733b7935eb932979b36f5ec5301c4d7594599b279c1d1c5928cfd856d35"
+  },
+  "wardrobe": {
+    "path": "Art/Concept/build-07/palmetto-05.png",
+    "record": "CR-016",
+    "sha256": "20bdd84cde5c0234563e89c58dd5c044dc298d5e35c8e08fbcb2408f4a25f63e"
+  },
+  "suit_and_glasses": {
+    "path": "Art/Concept/build-07/rider-front.png",
+    "record": "CR-015-A",
+    "sha256": "7e8b407b83c1609d850bef496ed6c5529a6f5d1cfdda3b0e1db1c0ef28c0adbc"
+  },
+  "motion": {
+    "path": "Design/Build7/Animation/Blender-Prompt.txt",
+    "record": "CR-017",
+    "sha256": "58010b56d78d1f37bc45d4f42f81b7cd4c36cc9a2d6c991a5b30e17f7a1515f5"
+  },
+  "study": {
+    "path": "Design/Build7/Animation/Riding-Study.md",
+    "record": "CR-017",
+    "sha256": "ed48b2d5538bb5881cc0d940341083145d03a0e39bde297dc5eecea11941ec43"
+  },
+  "biscuit": {
+    "path": "Art/Concept/characters/05-biscuit.png",
+    "record": "CR-003",
+    "sha256": "f351ff737c633ccbb69c4e35ef4f4e8b90793a147c82b59f849f6fe9cd906aba"
+  },
+  "cast_first": {
+    "path": "Art/Concept/build-07/first-stories.png",
+    "record": "CR-015",
+    "sha256": "248c87a36e16eb8fe2626dd48e3d64c6997eb1b0290e9893ccf38f34a8e31036"
+  },
+  "cast_local": {
+    "path": "Art/Concept/build-07/local-stories.png",
+    "record": "CR-015",
+    "sha256": "ee84946e6b7996984f442b9f67e4a0b307c840358087ce11fdf5aa961d155649"
+  },
+  "cast_shop": {
+    "path": "Art/Concept/build-07/shop-and-rival.png",
+    "record": "CR-015",
+    "sha256": "bac28e2cfee3d139471998dd9982b3dfcd0310f5a0636e0104434c2005a392b1"
+  },
+  "wordmark": {
+    "path": "Art/Brand/White/HP-White-transparent.png",
+    "record": "CR-014",
+    "sha256": "2bed410aae020f23cc82b66011849573085920dc8419c0de3690ab4668762805"
+  },
+  "icon": {
+    "path": "Art/Concept/icons/B3.png",
+    "record": "CR-014",
+    "sha256": "46eee5640000560f369a24381f90eeb4969bdc50254bcd0a0daf5533473f127b"
+  },
+  "feedback": {
+    "path": "PLAYTEST-FEEDBACK-BUILD-7-2026-12-16.md",
+    "record": "Build 7",
+    "sha256": "43affc4bd13c71504bf0536b97e8d1a96206ba167230feffc19d74c90446978f"
+  }
+}

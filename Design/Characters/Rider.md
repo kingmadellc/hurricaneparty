@@ -1,5 +1,7 @@
 # Player rider · The only person in town who knows when the flash goes off
 
+> **Retired casting exercise.** Use [Rae in the actual playable](../Build8/README.md). The badge choices, outfit and poses below belong to the original pitch.
+
 One wide sheet, three stacked rows. Each row shows a full-length front and rear three-quarter view at common scale, three expression crops, one action pose with the electric board, four color chips and a pure black silhouette. Keep the eye line on the exit. The chapel got the candid shot. Nobody posed for it.
 
 ## Personality · typeset these two lines once across the sheet

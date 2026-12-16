@@ -1,5 +1,7 @@
 # The Palmetto Key cast · CR-003
 
+> **Casting history.** [Build 8](../Build8/README.md) uses Rae as the sole playable rider and keeps the supporting cast as NPCs. See [selected studies](../../Art/Concept/characters/README.md). Keep Jo and Nia provisional.
+
 [Frankie, Kip and Biscuit](Leads.md) · [Eight locals](Locals.md) · [Three starting riders](Rider.md)
 
 **The chapel camera test.** Cover the name. Shrink the figure to the size of a guest in the back of a bad wedding photo. Can you tell who came along, and what they were doing when the flash went off?
@@ -44,7 +46,7 @@ Give contenders equal lighting, area and finish. Compare three or four shapes be
 - **People who work here.** A local’s repaired seam or well-used tool should tell us more than a smile at the camera. Keep Kip immaculate down to the last fastener. His reaction to losing the line can break that composure.
 - **The same dog in two sheets.** Transfer the ear lengths, muzzle, center of gravity and tie width from sheet 05 to 13. Use Matt’s French bulldog A in the lean, airborne and wet tests. The fitted seat stays under him in the airborne picture. Vary the ties separately. At small size, test the contour without the tie or markings, then put the tie back. A plush should keep that read with stitched features, a few broad fabric panels and a soft sewn-on bow.
 - **The same old friends.** Pair June’s elbow with the lower edge of a print and Len’s matching bow with Biscuit’s. Their scale should make sense together. Keep the choice of season ending open.
-- **The rider’s back matters.** Show the leaning stripe, compact flotation vest, distinctive technical suit and electric board. Keep the second battery buried under the traction pad. Show the jet and how the board pulls the sled. Matt’s latest styling direction supersedes the shorts in the earlier draft for this exploration.
+- **The rider’s back matters.** Read changes in balance through her shoulders and hips. Use the black suit and optional [signed 05](../../Art/Concept/build-07/palmetto-05.png).
 - **Lighting.** Sample the chosen CR-002 plate for the key and reflected color. Keep chips flat so the same cloth can be identified in noon sun and a squall. Reserve wet highlights for rain-facing material. Check the crew in grayscale and as individual silhouettes against both foam and dark water.
 
 ## Delivery and review

@@ -1,8 +1,8 @@
 # Factory and build instructions
 
-Moved from the repository README on 2026-12-15 so the front page can describe the game. Content unchanged.
+These instructions cover the public engineering fixture. See the [Build 8 handoff](../Design/Build8/README.md) for the separate private playable.
 
-Factory Zero is in progress. This branch contains a headless engineering fixture and an unverified UE 5.8 project shell. There is no playable build yet.
+Factory Zero is in progress. This branch contains a headless engineering fixture and an unverified UE 5.8 project shell. The private Build 7 playtest runs separately. These tests cannot certify that build.
 
 ## Open fixture on Linux
 

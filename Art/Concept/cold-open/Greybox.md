@@ -1,5 +1,7 @@
 # M1 opening proposal · The first print
 
+> **Earlier composition study.** Preserve framing and route ideas. [Build 8](../../../Design/Build8/README.md) governs Rae’s current outfit and animation. Biscuit is available at the first dock before the chapel run.
+
 **Decision** · Give the first player-facing minute to the honeymoon balcony. Preserve [M1’s isolated handling checks](../../../Design/Plan.md). Schedule only after Factory Zero passes and the team releases the batch stop. This page proposes a scene. It authorizes no implementation.
 
 **Start** · One continuous 60-second pass in a fixed early-Surge vignette, separate from the first season clock. Begin under player control at the pier mouth, already moving. Gym glow high on the ridge, gold boat arriving right. No control prompts, tutorial gates, forced steering or cinematic cuts. Honor the active bindings and one-stick mode. Reset returns to the same approach.
