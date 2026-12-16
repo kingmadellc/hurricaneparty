@@ -1,0 +1,14 @@
+{
+ "id":"M0-004","revision":1,"owner":"Factory Engineer","base":"0e760fe","canon":"02",
+ "loop":"factory","depends":[],"flag":"manual diagnostic only",
+ "hypothesis":"Static inventory separates Linux fixture gaps from Windows integration gaps before a worker launch.",
+ "metric":"correctly classified open test methods out of 8","target":8,
+ "predicted_delta":8,"prediction":0.85,
+ "event":"All eight frozen test methods succeed on the first candidate without launching tools or changing state.",
+ "baseline":"Absent preflight predicts 0/8. Record actual red run and frozen test digest before implementation.",
+ "acceptance":"Factory/tests/test_preflight.py on the same Python host before and after. JSON inventory only. Exit 1 for missing selected markers. No evaluator, reservation, external commands, path output or state writes.",
+ "budget":"Manual only. At most 3 weekly factory iterations, 90 min, 6 CPU h, 0 GPU, USD 0, subject to remaining batch cap of 5 total. No dispatch.",
+ "risk":"Static markers can be stale or absent from PATH. No tool compatibility, installed plugin, license, build, runtime or M0 clearance inferred.",
+ "rollback":"Omit the diagnostic. Preserve the existing evaluator and last verified artifact.",
+ "human_gates":"Fresh independent reproduction and owner review. Existing factory, platform and promotion gates remain open."
+}

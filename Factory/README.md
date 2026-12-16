@@ -20,3 +20,9 @@ Use stable-width arithmetic for simulation, explicit units, ordered state update
 ## Outstanding integration gates
 
 An authorized Windows worker must validate UE 5.8 project generation, Editor and Game targets, local MCP, GDK PC packaging and marker import. Confirm installed plugin IDs on that worker. Run only xbox --skill first, then owner sign-in and a documented read-only JSON query. Keep outputs private. A custodian must independently provision isolated holdout and enforce budget and stop state across workers. No public runner gets that access. See the plan for performance, replay and review gates.
+
+## Read-only worker inventory
+
+From the repository root, run `python3 -B Factory/preflight.py --target fixture` on Linux or `python -B Factory/preflight.py --target windows` in a Windows developer shell with `cl.exe` on PATH. For Windows, set `HP_UE_ROOT` to the directory containing `Engine`, `HP_WINDOWS_HEADER` to the full path of `Windows.h`, and `HP_GDK_HEADER` to the full path of `XGameRuntime.h`. Keep those paths private.
+
+Both commands print a JSON inventory for both targets. Exit 0 means every selected marker was found. Exit 1 means at least one selected marker was missing or invalid. A false marker can reflect a missing PATH entry or unset variable. The diagnostic reads metadata and locates executables without launching them, reserving an attempt or writing state. It cannot establish tool compatibility, plugin installation, licensing, build success or M0 clearance. The first Xbox CLI invocation remains `xbox --skill`.

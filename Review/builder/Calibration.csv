@@ -2,3 +2,4 @@ card,event,probability,outcome,brier,revision
 M0-001,zero different frames,0.95,1,0.0025,6ff98b9
 M0-002,portable descriptor and schema checks pass,0.90,1,0.0100,6ff98b9
 M0-003,zero accepted joined tokens in regression,0.95,1,0.0025,6ff98b9
+M0-004,first candidate passes all eight inventory methods,0.85,1,0.0225,sha256:1856ff876b9edeb7998a4747e32263b8799300b71d4dc30f9e3590280adce3e1
