@@ -1,0 +1,73 @@
+{
+  "id": "CR-005",
+  "intent": "Let Matt compare equipment silhouettes at rider scale and select six new loads that change a turn, landing, delivery or photo.",
+  "inputs": {
+    "canon_03": "2c4a362fbd9c213640c94bb502ce0c0ebb9498f2",
+    "art_direction": "2dc8a7989ea19a94fb2c0e7747e876f03f4c2b9f",
+    "cast": "c2f7a5edf41232ad5c4ee25c5c7bc1c3382bac29",
+    "locations": "98548ce62d33749032a944af63d7f5e85753ded7",
+    "cargo_review": "CREATIVE-REVIEW.md §1"
+  },
+  "outputs": [
+    "Art/Concept/props/README.md",
+    "Art/Concept/props/Cargo.md",
+    "Art/Concept/props/01-boards.png",
+    "Art/Concept/props/02-finishes.png",
+    "Art/Concept/props/03-tow-rig.png",
+    "Art/Concept/props/04-kip-gold.png",
+    "Art/Concept/props/05-franchise.png",
+    "Art/Concept/props/06-flamingo.png",
+    "Art/Concept/props/07-basket.png",
+    "Art/Concept/props/08-ramp.png",
+    "Art/Concept/props/09-originals.png",
+    "Art/Concept/props/10-offers.png",
+    "Art/Concept/props/11-turns.png",
+    "Art/Concept/props/12-beats.png",
+    "Art/Concept/props/13-finish.png",
+    "Art/Concept/props/scale.svg",
+    "Art/Concept/props/studies/02-finishes.png",
+    "Art/Concept/props/studies/03-tow-rig.png",
+    "Art/Concept/props/studies/race/02-finishes.png",
+    "Art/ASSET_LEDGER.md",
+    "Review/builder/CR-005.md",
+    "DECISIONS.md",
+    "progress.md"
+  ],
+  "checks": [
+    "Inspect a standing 1.8 m rider scale cue on every sheet. Cross-check proposed size references separately.",
+    "Four low-profile electric boards, two concealed batteries, Jo's underside signatures, six earned finishes and a tow rig with Biscuit's own passenger position.",
+    "Compare gold airboats, a separate season-two refit and three sponsor liveries with one sample player name.",
+    "Compare neutral, deflating and wind-loaded flamingos. Include the helicopter basket and ridge gym ramp.",
+    "Count three returning plus twelve proposed cargo entries. Check weight, tow response, player options and comedy for each."
+  ],
+  "owner_review_questions": [
+    "Which six of twelve new cargo items should join the season?"
+  ],
+  "status": "Matt selected equipment, full columns and six season additions. Concept only.",
+  "owner_choices": {
+    "board": "C · Twin Fin",
+    "initial_finishes": "All six declined",
+    "finishes": "All six from the shop rack. Retire both earlier sets.",
+    "tube": "Offer Tangerine, Whitewall and Pool Rules as player choices.",
+    "airboat": "C · Franchise",
+    "flamingo": "B · Big Float",
+    "basket": "B · String Bag",
+    "ramp": "A · Home Court",
+    "sheet_columns": {
+      "05": "C",
+      "09": "C",
+      "10": "B",
+      "11": "B",
+      "12": "B",
+      "13": "C"
+    },
+    "season_additions": [
+      "01",
+      "02",
+      "03",
+      "06",
+      "08",
+      "12"
+    ]
+  }
+}

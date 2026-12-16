@@ -1,12 +1,14 @@
 # First Print · the first minute on the board
 
-**Working M1 brief** · 2026-12-12 · [Storyboard](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/README.md) · [Original measurements](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/Greybox.md) · [Factory Zero status](../Review/builder/M0-Restart.md)
+> **Historical record.** Original greybox experiment only. See [the current first encounter](../Build7/Guide.md#the-first-ride) and [Rae’s wardrobe](../../Records/CR-016/README.md). The original delay of Biscuit and earlier costume have been superseded.
+
+**Working M1 brief** · 2026-12-12 · [Storyboard](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/README.md) · [Original measurements](https://github.com/kingmadellc/hurricaneparty/blob/86e035204b760291a65f6e1168b227b7682090a1/Art/Concept/cold-open/Greybox.md) · [Factory Zero status](../../Review/builder/M0-Restart.md)
 
 **Will a rider who already made the easy exit turn around for a better picture?**
 
 Keep the choice visible from the water. The pink reflection leads through the aisle. Amber bulbs lead up the luggage ramp. The fixed chapel camera photographs either route. After landing, show the rider the actual print while they can still steer back. Give them 35 seconds to decide what to do next.
 
-Use this as the first player-facing scene after Factory Zero passes and the owner releases the stop. Keep the [five handling checks](Plan.md) for flat water, current, surf break, rail and air. This brief records a proposed experiment. There is no playable scene or fun verdict yet.
+Use this as the first player-facing scene after Factory Zero passes and the owner releases the stop. Keep the [five handling checks](../Plan.md) for flat water, current, surf break, rail and air. This brief records a proposed experiment. There is no playable scene or fun verdict yet.
 
 ## Build only what answers the question
 

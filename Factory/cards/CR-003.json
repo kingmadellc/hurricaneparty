@@ -1,0 +1,57 @@
+{
+  "id": "CR-003",
+  "intent": "Compare thirteen cast sheets in the chosen CR-002 direction. Span young adults through retirees and test the Basset candidates in the chapel photo.",
+  "canon": "2c4a362fbd9c213640c94bb502ce0c0ebb9498f2",
+  "outputs": [
+    "Design/Characters/",
+    "Review/builder/CR-003.md",
+    "DECISIONS.md",
+    "progress.md",
+    "Art/Concept/characters/",
+    "Art/ASSET_LEDGER.md"
+  ],
+  "owner_review_questions": [
+    "Which new Jo feels like she built the board?",
+    "Which Nia should judge from the diner porch?",
+    "Which rider should start the first ride? Which other looks should be available alongside it?",
+    "Does the age range read across the town? Does the Frenchie’s lean read in silhouette?"
+  ],
+  "status": "9 owner selections recorded. Pending review of the remaining concepts.",
+  "direction": "D lighting, B surface wear, A wave definition. Recessed battery under continuous deck.",
+  "sheet_delivery": {
+    "directory": "Art/Concept/characters/",
+    "ledger": "Art/ASSET_LEDGER.md",
+    "sheets": [
+      "Frankie Vale",
+      "Kip",
+      "June Henderson",
+      "Len Henderson",
+      "Biscuit",
+      "Jo Bell",
+      "Paz Vega",
+      "Walt Reed",
+      "Nia Brooks",
+      "Kit Lane",
+      "Sol Das",
+      "Player rider (A/B/C)",
+      "Biscuit in motion and bow ties"
+    ],
+    "checks": [
+      "Front and three-quarter views, three expressions, signature pose with prop, palette chips, pure black silhouette, two personality lines sourced from canon.",
+      "Three adult starting riders including men and women, varied ages and builds. The e-surf board carries the extra battery beneath a continuous deck.",
+      "Show Matt’s French bulldog A leaning, airborne in the fitted seat and soaked. Compare three bows separately.",
+      "Record full prompts and provenance for every image, then seek owner choices before refinement."
+    ]
+  },
+  "owner_choices": {
+    "Frankie Vale": "C · Eye correspondent",
+    "Kip": "A · Waterfront closing",
+    "June Henderson": "C · Outside lane",
+    "Len Henderson": "A · Dune groomer",
+    "Biscuit": "A · French bulldog",
+    "Paz Vega": "C · Marina service",
+    "Walt Reed": "C · Shrimp whisperer",
+    "Kit Lane": "B · Wedding circuit",
+    "Sol Das": "B · Station lifer"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id":"CR-008",
+  "intent":"Find Frankie's voice and test Kit's all-clear before casting or scoring.",
+  "outputs":["Design/Frankie-Lines.md","Design/Table-Read.md","Design/Audio-Direction.md","Art/Concept/audio/","Art/ASSET_LEDGER.md","Review/builder/CR-008.md","DECISIONS.md","progress.md"],
+  "checks":["120 one-breath lines under twelve words covering 14 trigger families","20 priority reads, 15 separate rests with reasons, 50-line reader protocol","Three original instrumental audio concepts, no voice or sampled performance"],
+  "owner_review_questions":["Which Frankie voice?","Which of the twenty priority reads survive?","Which all-clear should lead?"]
+}
