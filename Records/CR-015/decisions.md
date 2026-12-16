@@ -1,0 +1,2 @@
+2026-12-15 · CR-015-A-01 · King Made identified Build 6 as the active game and Build 7 as the guide target. Keep Biscuit first in play and let the player invite him into the collection basket.
+2026-12-15 · CR-015-A-02 · The owner will create an opening scene in which the default female rider receives a premium black wetsuit. Keep the suit entirely black, thin and technical. The vivid baseball sunglasses and an outer collectible are found during play. A Hawaiian shirt and the costume studies are superseded.
