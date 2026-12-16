@@ -15,7 +15,7 @@
 1. Identify the actual Build 6 launch target and make a baseline capture. Compare that project with the guide. Mark what’s present, partial and missing.
 2. Apply the [all-black gift and found layers](Guide.md#default-rider--the-gift-and-the-finds). Leave the opening cutscene to King Made. Use the existing safe entry until then. King Made approved both rider views. Use these exact images for the model and wardrobe pass.
 3. Test the same course with and without Biscuit. Add only missing behavior. Then test the photo, wind reversal and cast beats. Keep a playable rollback point at each checkpoint.
-4. Record the real build ID, revision and test results. Keep Windows packages out of the public repository. Validate the package launches from a clean extraction before sharing it privately.
+4. Record the real build ID, revision and test results. Follow the [private Windows release steps](../../Distribution/README.md). Validate the package launches from a clean extraction before sharing it privately.
 
 ![The gift, the glasses, the jersey](../../Art/Concept/build-07/rider-front.png)
 
