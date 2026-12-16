@@ -1,5 +1,7 @@
 # Signs of Palmetto Key
 
+The title studies below are superseded by the [white master](../../Brand/hurricane-party-wordmark.png). The town identities and sponsor proposals remain available.
+
 **CR-007 · Art review** · AI-generated · concept only · not for shipping
 
 Every symbol and letter in the individual SVG marks is drawn with paths. The proof pages use type for their captions. **Trademark and visual similarity review are open for every name, mark, line and placement before public use.** Tidebell Flight Works is a proposed fictional private launch operator. Keep its identity on ground signage. The launch vehicle and pad stay unmarked.
@@ -52,4 +54,4 @@ A is a roadside sign, B a badge, C an enamel panel and D a shape built around th
 
 Each group accepts one 520 × 216 vector in local coordinates. Keep the outer transform and replace the contents of that group with the inner artwork of the selected sign. Keep the letters upright on both sides of the hull. Remy Rook is a width test for the player’s badge. Fit the actual name proportionally. Preserve the purchase in next storm’s photos after the vinyl comes off. The mockups use the shaped board and spinning pie as examples. The **05 C** selection in the prop book fixes Jo’s as lead sponsor.
 
-[Ad sheet SVG](ad-test.svg) · [Image ledger](../../ASSET_LEDGER.md) · [Inspection notes](../../../Review/builder/CR-007.md)
+[Ad sheet SVG](ad-test.svg) · [Image ledger](../../../Records/CR-007/assets.md) · [Inspection notes](../../../Review/builder/CR-007.md)
