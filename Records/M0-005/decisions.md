@@ -1,0 +1,1 @@
+2026-12-12 · D007 · Owner approved publishing one documentation-only draft PR for the consolidated handoff and Windows checklist. Leave main and the eleven drafts intact. Keep the existing engineering, spending, account and release decisions in effect.
