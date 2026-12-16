@@ -1,0 +1,15 @@
+{
+  "id": "CR-000",
+  "intent": "Record Matt's Prompt 0 for parallel creative pre-production and identify the first subject for review.",
+  "outputs": [
+    "Design/Archive/CR-000-Preamble.md",
+    "Review/builder/CR-000.md",
+    "Records/CR-000/README.md",
+    "Records/CR-000/decisions.md"
+  ],
+  "owner_review_questions": [
+    "Which subject should Prompt 1 explore?",
+    "Should the first pass be visual directions or a written treatment?"
+  ],
+  "status": "Historical brief. See Records/CR-000/README.md"
+}
