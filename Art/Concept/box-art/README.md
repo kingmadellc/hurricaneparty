@@ -38,4 +38,4 @@ The four original frames record the composition vote. The [clean plate](clean-19
 
 [First portrait](studies/cover-2x3.png) · [first square](studies/tile-1x1.png) · [first wide](studies/clean-1920x1080.png) · [amber guitar](studies/amber-portrait.png) · [first chase](studies/chase-first.png) · [grin portrait](studies/grin-cover-2x3.png) · [grin square](studies/grin-tile-1x1.png) · [grin wide](studies/grin-clean-1920x1080.png) · [airborne clothing study](studies/hover.png)
 
-[Ledger](../../ASSET_LEDGER.md) · [Inspection notes](../../../Review/builder/CR-006.md)
+[Ledger](../../../Records/CR-006/assets.md) · [Inspection notes](../../../Review/builder/CR-006.md)

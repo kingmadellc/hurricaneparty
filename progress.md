@@ -11,5 +11,3 @@
 2026-12-13 · OPS-001 · Added PR conventions, title and date checks, a factory lesson and the creative index. Scanned 15 drafts. The [builder report](Review/builder/OPS-001.md) proposes three renames, one date note and individual integration decisions. All remain pending owner approval.
 
 2026-12-13 · OPS-001 · Applied the approved titles to #3, #14 and #15. All 16 open titles passed the check. Appended the Pacific date correction for CR-013-A-04 and CR-013-A-05 without changing the original entries. The owner authorized only #18 to merge. All other drafts remain on hold.
-
-2026-12-12 · CR-006 · [Four directions and three A adaptations](Art/Concept/box-art/README.md) inspected and ledgered. Wave contact replaces the airborne portrait after owner review. Check title fit after CR-007. Creative only.
