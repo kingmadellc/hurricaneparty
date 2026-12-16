@@ -1,4 +1,6 @@
-# HURRICANE PARTY · draft 02
+# HURRICANE PARTY · Palmetto Key
+
+> Current story reference. [Build 8](Build8/README.md) defines the next playable delivery. Retain the draft 02 foundation and subsequent owner decisions. [Draft 03](Archive/CR-001-Canon-03.md) contains alternate writing and proposals. Its unresolved choices stay open.
 
 **Everyone else evacuated. You brought a board.**
 
@@ -10,9 +12,19 @@ The second time, you’re trying to get the dog in the wedding photo.
 
 A strip of Florida’s Space Coast where you can watch a rocket go up from the parking lot of a business that sells live shrimp, does divorces and has a pretty good Cuban sandwich. The town spent its entire tourism budget on a giant inflatable flamingo. It got loose in April. They still pay for the billboard.
 
-You’re a local with a homemade surf-wake hybrid, a tow hook and a running argument with June Henderson about whether a person on a board counts as a motor vehicle. You want the biggest haul on the island. You want everybody at the gym to see you come in. And when June calls from a rooftop, you go get June. She’s the only person who knows how to keep score.
+You’re Rae, a local with a homemade surf-wake hybrid, a tow hook and a running argument with June Henderson about whether a person on a board counts as a motor vehicle. You want the biggest haul on the island. You want everybody at the gym to see you come in. And when June calls from a rooftop, you go get June. She’s the only person who knows how to keep score.
 
 **The party is the crowd at the finish.** Your last hundred feet are uphill through the high school parking lot. The gym doors are open. Somebody’s working the basketball buzzer. You can bank a perfectly good run on the ramp. You can also try to clear the school sign with half a bait shop tied to your waist.
+
+## Rae and Biscuit
+
+Rae receives a plain black technical wetsuit. The loud mirrored shades, signed Palmetto 05 jersey and green bag on her left hip are finds. [Wardrobe and story decision](../Records/CR-016/README.md)
+
+Biscuit is the first character you meet in play. A cream French bulldog in a red bow tie taps the collection basket. Take him along and he can lean into a near miss. Ride solo and he’ll be there at a later safe dock. He rides in the basket’s fitted seat and never takes a cargo slot.
+
+**Oh for Five.** Biscuit chased five foul balls on his one night as Palmetto’s ball dog. He returned zero. June kept score. Len found all five planting petunias. The team signed a full-size 05 jersey for the clubhouse. That’s the shirt Rae saves. Keep the number clean and the autographs below it.
+
+The three-story flamingo is the town’s runaway tourism attraction. In the Eye you can tow it into position. When the wind reverses, it tows you. Let go at the right moment and carry the speed into a jump. The bird’s side tether releases independently of the basket.
 
 ## Give the player a terrible idea
 
@@ -41,7 +53,7 @@ The eye gets a real stretch of quiet. Give the player time to feel how far they�
 
 ## The local economy
 
-Hook light, heavy or fragile salvage. Put a neighbor or the Hendersons and Biscuit on the sled. Every extra pound changes the turn. Chain tricks to multiply what you bank. Bail and the haul scatters, the multiplier breaks and the race for your stuff starts all over again. A separated sled gets a radio handoff. You earn the rescue credit by bringing it home yourself.
+Hook light, heavy or fragile salvage. Give a neighbor or the Hendersons a ride on the sled. Biscuit keeps his own seat in the collection basket. Every extra pound changes the turn. Chain tricks to multiply what you bank. Bail and the haul scatters, the multiplier breaks and the race for your stuff starts all over again. A separated sled gets a radio handoff. You earn the rescue credit by bringing it home yourself.
 
 Before the eye, **Call Your Shot** on air. Name a haul and a finish time. Put a slice of your style bonus on the line. Frankie remembers the exact words you used.
 

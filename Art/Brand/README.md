@@ -14,4 +14,4 @@
 
 Use the approved image intact. The surfboard I and the little Biscuit in the C belong to the mark. The tiny exports inside White are evaluation samples. Use B3 to guide the standalone icon. [Provenance and hashes](../../Records/CR-014/assets.md)
 
-[Build 7 guide and approved rider sheets](../../Design/Build7/README.md)
+[Current rider references and delivery checks](../../Design/Build8/README.md)

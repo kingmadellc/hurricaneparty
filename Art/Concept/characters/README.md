@@ -8,7 +8,6 @@
 
 - [Jo Bell](06-jo.png) · Which new Jo feels like she built the board?
 - [Nia Brooks](09-nia.png) · Which Nia should judge from the diner porch?
-- [Player rider](12-riders.png) · Which rider should start the first ride? Which other looks should be available alongside it?
 
 ## Matt’s picks
 
@@ -148,7 +147,9 @@ The first dog sketches, the Basset round and the original Jo sheet are retired. 
 > “I did the weather from a pay phone.”<br>
 > “Had to leave out Thursday.”
 
-## 12 · Player rider · Open choice
+## 12 · Player rider · Retired alternatives
+
+Keep Rae from the actual playable. Use [the current wardrobe](../build-07/palmetto-05.png) and [Build 8 motion instructions](../../../Design/Build8/README.md).
 
 [![Player rider comparison sheet](12-riders.png)](12-riders.png)
 

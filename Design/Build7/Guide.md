@@ -1,5 +1,7 @@
 # Hurricane Party · Build 7
 
+> **Build 7 design history.** Follow [Build 8](../Build8/README.md) for the active baseline and scope. Reuse the character and encounter details below. Earlier milestones and test hypotheses describe the last handoff.
+
 ## One more pass
 
 **Biscuit spots things you might miss. The Big Float takes you places you might miss.** Both should make a rider change course for the sheer pleasure of trying something. Keep the board responsive enough that a solo run is still worth playing.
@@ -275,4 +277,4 @@ The owner specified the gift, black suit, found gear including the glasses, earl
 - [Approved canon on main](../HURRICANE-PARTY-Canon.md) · [Draft 03 proposals](https://github.com/kingmadellc/hurricaneparty/pull/5) · [Build 3 feedback](../../PLAYTEST-FEEDBACK-BUILD-3-2026-12-15.md) · [Build 2 feedback](../../PLAYTEST-FEEDBACK-BUILD-2-2026-12-14.md).
 - [Source register](../../Records/CR-015/assets.md) · [Ride checks](Ride-checks.csv).
 
-Build 6 is the owner's current local baseline. Use the real running game to settle map, controller, timing and save details. These illustrations are AI-generated visual studies. They do not establish model completion or engine performance.
+Build 6 was the baseline for Build 7. Use the real running game to settle map, controller, timing and save details. These illustrations are AI-generated visual studies. They do not establish model completion or engine performance.

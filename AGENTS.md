@@ -1,6 +1,8 @@
 # HURRICANE PARTY continuity
 
-Read this file and Design/HURRICANE-PARTY-Canon.md before content edits, then the relevant [records](Records/), the historical progress.md and DECISIONS.md, Design/Plan.md and Factory/FACTORY.md. The first gate is owner approval of the plan. No M0 implementation before then. No game change before Factory Zero passes, except its isolated proof fixture.
+> **Build 8 follows the Build 7 playtest.** On the build machine, resolve the current handoff from main in a separate checkout. Treat Archives, old briefs, concept sheets and past playtests as context. Where the owner has revised a choice, update the active guide, its affected links and the reference manifest in the same PR. Preserve older decisions. A clean PR establishes repository state only. Verify the packaged game separately.
+
+Read the [current build handoff](Design/Build8/README.md) and [live canon](Design/HURRICANE-PARTY-Canon.md) before content edits, then the relevant [records](Records/), the historical progress.md and DECISIONS.md, Design/Plan.md and Factory/FACTORY.md. The first gate is owner approval of the plan. No M0 implementation before then. In this public engineering shell, no game change before Factory Zero passes, except its isolated proof fixture. The owner runs a separate private playable track in parallel. Follow the actual project’s instructions there. Keep the public checkout separate from the game and never replace the working playable with this shell.
 
 Keep dated evidence and gaps in the PR’s own record. Never rewrite a decision. Append a superseding ID with reason and owner. Propose canon changes first. Keep partner material, private source, raw telemetry, secrets, sealed tests and licensed binaries outside this public repository. Use a common exclusive media lease for capture, render and GPU QA.
 

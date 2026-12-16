@@ -76,8 +76,14 @@ def publish(path, entry, build, revision):
     if build < 1 or not re.fullmatch("[a-fA-F0-9]{7,64}", revision):
         raise ValueError("Use a positive build number and actual source revision hash.")
     validate(path, entry)
-    check_destination()
     digest = sha([path])
+    if build == 8:
+        if __package__:
+            from . import build8
+        else:
+            import build8
+        build8.check(path, revision, digest)
+    check_destination()
     tag = f"win-{build}-{revision[:12]}-{digest[:12]}"
     name = f"HurricaneParty-{tag}.zip"
     with tempfile.TemporaryDirectory() as tmp:

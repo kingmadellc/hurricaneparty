@@ -2,7 +2,7 @@
 
 [![Hurricane Party](../../Art/Brand/White/HP-White.png)](../../Art/Brand/White/HP-White-transparent.png)
 
-**Codex entry point.** Start with the original playable Build 6 on the build machine. Preserve its controls, handling, saves and any work in progress. Check the actual project and current repository instructions. The version of the engine shell in this checkout alone cannot stand in for a verified playable.
+**Historical Build 7 brief.** The owner is testing this build. For the next pass use [Build 8](../Build8/README.md) with the actual Build 7 playable. The Build 6 instructions below describe the previous transition.
 
 [Implementation guide](Guide.md) · [24 ride checks](Ride-checks.csv) · [Original title and key art](../../Art/Brand/README.md) · [Source register](../../Records/CR-015/assets.md)
 

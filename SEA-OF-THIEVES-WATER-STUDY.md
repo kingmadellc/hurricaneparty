@@ -2,7 +2,7 @@
 
 **What those designers did, what it means for a flooded Florida town, and what we should build, in what order.**
 
-Status: research draft, prepared Dec 16, 2026, for Matt to review. Local only, not pushed to GitHub. Companion to HYDRO-THUNDER-DNA.md: that doc covers how the board should feel on the water; this one covers how the water itself should be built and lit.
+Research draft · 2026-12-16 · For Matt’s review. This study covers water and lighting. [Board feel](HYDRO-THUNDER-DNA.md) and the [Build 8 handoff](Design/Build8/README.md) cover handling and current priorities.
 
 ## Step 1: is there a prior study?
 

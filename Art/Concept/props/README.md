@@ -1,5 +1,7 @@
 # Jo’s rack and the rest of the parking lot
 
+> [Current equipment use](../../../Design/Build8/README.md) gives Biscuit a fitted basket seat at the first dock. The three solo tube designs below are cosmetic references. Keep the giant bird on its own side fitting.
+
 **CR-005 · Palmetto Key · Owner review**
 AI-generated · concept only · not for shipping
 
@@ -26,7 +28,7 @@ All six keep the same recessed drive, two flush batteries underfoot, shallow spl
 
 ![Three snug selectable passenger tubes and the board connection](03-tow-rig.png)
 
-**Biscuit gets all three from his first solo ride.** A · Tangerine puts a square repair on loud orange vinyl. B · Whitewall gives him a black tire and a cream stripe fit for a parade. C · Pool Rules borrows the mint stripes off the motel loungers. The player can swap them independently of board finish. Tangerine appears in the cover studies so the eye can follow the same orange dot through all four pictures.
+**Earlier tube studies.** A · Tangerine puts a square repair on loud orange vinyl. B · Whitewall gives him a black tire and a cream stripe fit for a parade. C · Pool Rules borrows the mint stripes off the motel loungers. The player can swap them independently of board finish. Tangerine appears in the cover studies so the eye can follow the same orange dot through all four pictures.
 
 Paz runs one short yellow line from the middle of the split tail through a low-profile release to one soft tab. The inset seat fits a single French bulldog. Paws on the rim, bow tie above it, ears clear. The paw lift, lean window, turn radius and chapel points stay the same across colors. On separation, Biscuit glides to the courtesy dock. The larger crew sled still takes other passenger groups and the cargo tray takes freight. Keep the solo ring small.
 

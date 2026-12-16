@@ -1,5 +1,7 @@
 # Signs of Palmetto Key
 
+> Use the [white master and B3 icon](../../Brand/README.md). Older title experiments below are historical. Town and sponsor studies retain their separate review status.
+
 The title studies below are superseded by the [white master](../../Brand/hurricane-party-wordmark.png). The town identities and sponsor proposals remain available.
 
 **CR-007 · Art review** · AI-generated · concept only · not for shipping

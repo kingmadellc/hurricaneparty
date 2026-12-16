@@ -9,3 +9,6 @@ Saved/
 *.sln
 .env
 *.blend1
+
+# Private Build 8 review and local video paths
+*.zip.build8.json
