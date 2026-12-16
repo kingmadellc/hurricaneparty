@@ -127,13 +127,11 @@ Compare against the local score table before enabling. Keep separate bests for s
 
 ## Default rider · The gift and the finds
 
-**Approved by King Made · 2026-12-15** · [Rider decision](../../Records/CR-015-A/README.md)
+**Approved by King Made · 2026-12-16** · [Latest decision](../../Records/CR-016/decisions.md) · [Suit and glasses](../../Art/Concept/build-07/rider-front.png)
 
-**One excellent black wetsuit. Everything else has a story.** The opening cutscene will show someone giving her the suit. The owner is creating that scene. Leave the giver, dialogue and exact circumstances open. Only the suit is guaranteed. The rider can finish a storm having found nothing, or wearing a small history of Palmetto Key.
+Rae receives one excellent plain black technical wetsuit. The rider can finish a storm having found nothing, or wearing a small history of Palmetto Key. Use the existing playable for her identity and movement. Retire the deep lunge in the earlier chase study.
 
-![The gift, the glasses, the jersey](../../Art/Concept/build-07/rider-front.png)
-
-![Three moments from the chase camera](../../Art/Concept/build-07/rider-chase.png)
+![Signed Palmetto 05 jersey with optional green pack](../../Art/Concept/build-07/palmetto-05.png)
 
 ### One rider, three moments
 
@@ -141,9 +139,17 @@ Compare against the local score table before enabling. Keep separate bests for s
 |---|---|---|
 | 01 · The gift | Sleek, full length black surf suit, bare feet, tied-back hair. She runs a thumb along a bonded seam. | Start with free control on the pier in the suit. No shades or accessories yet. Biscuit is the first interactive character. |
 | 02 · The shades | A palm tree and a floodlit fence reflected in a single outrageous pink, gold and orange lens. Acid-yellow speckled brow, pink temples. | Spot a glint in the fence by the flooded ball field. Approach on the water and use the existing pickup action. The rider can put them on during the next straight. |
-| 03 · The jersey | A faded powder-blue Palmetto jersey signed by a whole team, with a little flamingo patch and a mended button. The black sleeves and legs remain visible. | See a framed team photo hanging crooked beside the snack window. The matching shirt is about to wash out through a gap in the fence. Choose a line to recover it. Keep the signed front intact. |
+| 03 · The jersey | A signed ivory Palmetto jersey with mint pinstripes, pink right sleeve, mint left sleeve, yellow trim and the flamingo patch. Keep the outlined pink 05 clear of any paw mark. The black sleeves and legs remain visible. | See a framed team photo hanging crooked beside the snack window. The matching shirt is about to wash out through a gap in the fence. Choose a line to recover it. Keep the signed front intact. |
 
-The ball field and snack window are proposed staging. If the current map lacks a diamond, use the fence, glass display and flooded benches outside the gym. Both finds work in either order, independently of the dog. In the last study a faded waist pack and motel tag are separate optional finds from the lost-property shelf. The pack adds no cargo slots. The jersey number 05 is a team number.
+The ball field and snack window are proposed staging. If the current map lacks a diamond, use the fence, glass display and flooded benches outside the gym. Both finds work in either order, independently of the dog. A separate optional find in a flooded waterfront home is a green belt bag with fine patterned canvas and gold hardware. It sits slightly forward on Rae’s left hip. It adds no cargo slots. Use a cleared textile for production.
+
+### Oh for Five
+
+Biscuit spent one night as Palmetto’s ball dog. He chased down five foul balls. He brought back zero. June scored the night “oh for five.” Len found all five planting petunias. The team signed a full-size 05 jersey for the clubhouse. That’s the shirt Rae saves.
+
+The number also matches [Biscuit’s original casting sheet](../../Art/Concept/characters/05-biscuit.png). Keep the team autographs below the digits. No paw print.
+
+**Optional staging.** Leave a scorebook open at the snack window and let five mud-stained baseballs peek out of Len’s flower bed. If June spots the shirt near Biscuit, she can say, “Found all five. We're still working on ‘bring it here.’” No lore screen, quest requirement or bonus.
 
 ### Why bother saving the shirt?
 
