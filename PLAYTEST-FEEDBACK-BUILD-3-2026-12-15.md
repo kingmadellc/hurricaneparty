@@ -48,6 +48,21 @@ Matt's own words from playing the latest build on his PC, recorded live and uned
 
 - Matt will be making custom music using his Teenage Engineering gear, to build the music and add it in.
 
+## 9. Crashes and collision detection
+
+- If you run into something you should crash.
+- The crash should look embarrassing and maybe funny. The wipeout should be funny.
+
+## 10. Bad landings should crash
+
+- If you don't land something straight and in flow you should crash and wipe out.
+
+## 11. Getting back on the board should cost time
+
+- Getting back on your board you should have to shake off your hair.
+- It should just be an unpleasant thing that happens.
+- You lose a second or two getting back on your board.
+
 ---
 
 *Source: Matt's live dictation after playing the latest build on his PC, Dec 15, 2026. He asked that this be documented and put on GitHub so Codex and his other agents can read it.*
