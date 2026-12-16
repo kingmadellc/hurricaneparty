@@ -1,0 +1,30 @@
+{
+  "id": "CR-004",
+  "intent": "Make the geography and late route decisions of Palmetto Key’s first district readable in both directions. Propose three sites to block out after owner review.",
+  "canon": "2c4a362fbd9c213640c94bb502ce0c0ebb9498f2",
+  "art_direction": "2dc8a7989ea19a94fb2c0e7747e876f03f4c2b9f",
+  "outputs": [
+    "Art/Concept/locations/",
+    "Art/ASSET_LEDGER.md",
+    "Review/builder/CR-004.md",
+    "DECISIONS.md",
+    "progress.md"
+  ],
+  "checks": [
+    "Locate the pier east, the launch across the western lagoon and all named island stops in the canon drainage order.",
+    "Trace inland surge and post-eye seaward flow. Keep the ridge finish dry and the launch off the playable network.",
+    "Compare A, B and C compositions and show six establishing paintings at the specified phases.",
+    "Check three painted forks with a shared approach, two distinct lines and a visible landing."
+  ],
+  "owner_review_questions": [],
+  "status": "Matt approved map B, layout and the first three greybox sites. Engineering gates unchanged.",
+  "owner_choices": {
+    "illustrated_map": "B · Storm Aerial",
+    "layout": "Pier to canals, diner loop and ridge finish",
+    "first_greybox": [
+      "Pink Flamingo stairs with chapel exit",
+      "Bait shop cut",
+      "Ridge gym ramp"
+    ]
+  }
+}

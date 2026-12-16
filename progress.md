@@ -12,6 +12,24 @@
 
 2026-12-13 · OPS-001 · Applied the approved titles to #3, #14 and #15. All 16 open titles passed the check. Appended the Pacific date correction for CR-013-A-04 and CR-013-A-05 without changing the original entries. The owner authorized only #18 to merge. All other drafts remain on hold.
 
-2026-12-12 · Owner authorized bounded continuation at no more than five additional attempts and USD 0 additional spend (D005). Prepared [M0-004](Review/builder/M0-004.md), a read-only worker inventory, in a verified temporary snapshot of `0e760fe`. Tests were authored independently and frozen before implementation: red on the original source, then 8/8 on the first candidate. A [fresh reviewer](Review/reviewer/M0-004.md) reproduced them and passed 12 additional probes. Actual Windows CLI smoke returned 1 for both unready targets without state changes. Three M0-004 validation sessions used; no coordinator evaluations or hosted jobs launched. PR #2 is merged, but Factory Zero's target, enforcement, custodian, promotion and human gates remain open. No gameplay or art started; publication approval pending.
+2026-12-13 · CR-012 · Prepared four private script proofs, compared registration and checked licenses for three typefaces. The fourth option uses one continuous stroke. [Builder report](Review/builder/CR-012.md) and file hashes only in the public draft. Stopped at the script review.
 
-2026-12-12 · Owner approved publication of M0-004. Opened [draft PR #3](https://github.com/kingmadellc/hurricaneparty/pull/3) with the reviewed patch at `3a899c0`. Verified all ten published files against the approved snapshot and all other upstream blobs unchanged. Append-only notes record this approval; implementation and frozen test bytes are unchanged. The PR remains draft and unmerged. No further evaluations launched; full M0 remains open.
+2026-12-13 · CR-013 · Prepared four private float studies, four one-color proofs and a separate Biscuit callout. Rechecked board registration and reviewed the title at 200%. See the [builder report](Review/builder/CR-013.md) for measurement limits. Stopped after the first deliverable for owner selection.
+
+2026-12-13 · CR-013-A · Prepared the owner's selected A with a lower, wider Biscuit, a matching white proof and a separate callout. Compared both proofs with their originals and inspected the C at 200%. All pixel changes fall within the cameo area. The revised peek awaits owner review.
+
+2026-12-13 · CR-013-A-01 · Owner approved the revised wordmark. Verified both PNGs, the Biscuit detail and provenance against the four recorded SHA-256 hashes. Checked the contents of the private approved archive byte for byte. No artwork changed. This closes the first deliverable.
+
+2026-12-13 · CR-013-A-02 · Built a separate Anton proof, compared Biscuit with sheet A and prepared a flat title and standalone icons. Verified equal surfboard side bearings, original vinyl layer hash, clear space and output sizes. [Production notes](Review/builder/CR-013.md#production-proof) cover the limits. The owner has the private search notes. Public clearance remains open.
+
+2026-12-13 · CR-013 · Prepared three private [ocean treatments](Review/builder/CR-013.md#ocean-studies) and a Biscuit close-up. Checked registration of the Party layer and verified the packet checksums. No new selection or clearance recorded.
+
+2026-12-13 · CR-013-A-03 · Prepared the [muted Surf Club proof](Review/builder/CR-013.md#muted-surf-club) and a comparison for private review. Inspected the curls at 200% and verified the original board, Biscuit and float placement. The design remains private pending clearance.
+
+2026-12-13 · CR-013 · Prepared the private [Surf Club foam proof](Review/builder/CR-013.md#surf-club-foam) and a crest-only comparison. Checked both curls at 200%, compared both previews and verified the archive. Owner review and public clearance remain open.
+
+2026-12-14 · CR-013-A-04 · Prepared the [white, apricot and Surge proofs](Review/builder/CR-013.md#white-apricot-and-surge) with a longer continuous y loop. Checked the lighting, character silhouette, both small sizes and source registration. Verified the private files and archive. Owner review remains open.
+
+2026-12-14 · CR-013-A-05 · Owner approved the [white master](Review/builder/CR-013.md#approved-white-master). Verified all eight image files against the prior ledger and the embedded Party layer against its source. Checked the private archive byte for byte. Creative selection is complete. Public clearance remains open.
+
+2026-12-15 · OPS-003 · Rewrote the README around the game from the canon, added the approved wordmark at Art/Brand/hurricane-party-wordmark.png and moved the factory instructions unchanged to Factory/README.md. Ran the repository hygiene tests locally. No game or factory behavior changed.

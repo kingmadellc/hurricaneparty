@@ -1,0 +1,1 @@
+2026-12-12 · CR-008 · For owner review. Choose a voice for Frankie, judge the 20 priority reads against footage, and choose one of three original six-note all-clear sketches. Keep ignition to rumble clear for five seconds. No casting or licensing decision.

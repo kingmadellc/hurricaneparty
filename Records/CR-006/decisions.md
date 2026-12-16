@@ -1,0 +1,5 @@
+2026-12-12 · CR-006 · Matt requested four framings of the chapel photo. Use the selected Twin Fin, French bulldog A, snug inner tube and Kip’s Franchise canopy airboat. Keep space for the title and hold cover, tile and clean plate until he picks a composition.
+
+2026-12-12 · CR-006 · Matt picked A, the straight-on chapel souvenir under the bell, as the north star. Preserve guitar left, Biscuit looking into the lens in the middle, rider right, Kip below. Keep the unmarked launch pad and gym on the horizon. Correct the Twin Fin tow point in the adaptations. Portrait, tile and clean plate remain concept studies.
+
+2026-12-12 · CR-006 · Matt replaced the staged airborne pose with a fast chase after Kit’s amber C guitar. Keep the necks parallel. Use approachable concentration, a dark rash guard with the hood tucked flat, fitted olive wetsuit bottoms and a compact coral vest. Matt approved the direction with board and tube riding the wave. Retain the arch, bell and bow tie. This updates the cover concept only.

@@ -14,10 +14,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Test title and date rules
+          fetch-depth: 2
+      - name: Test repository conventions
         run: python3 -m unittest discover -s .github/scripts
-      - name: Check PR title and decision dates
+      - name: Check PR title, record ownership and dates
         env:
+          PR_BASE_SHA: HEAD^1
           PR_TITLE: ${{ github.event.pull_request.title }}
           TZ: America/Los_Angeles
         run: python3 .github/scripts/hygiene.py

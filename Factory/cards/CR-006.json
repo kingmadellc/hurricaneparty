@@ -1,0 +1,12 @@
+{
+  "id": "CR-006",
+  "intent": "Choose the one chapel photograph that tells the story of the ride before the title goes on it.",
+  "outputs": ["Art/Concept/box-art/", "Art/ASSET_LEDGER.md", "Review/builder/CR-006.md", "DECISIONS.md", "progress.md"],
+  "checks": [
+    "Compare four landscape compositions with identifiable title-safe sky or shadow.",
+    "Keep Biscuit centered and fully seated. Check the rider, airborne Twin Fin, tow, double-neck guitar, Kip’s wake, ridge crowd and distant private pad.",
+    "After selection only, adapt the chosen composition to a 2:3 cover, 1:1 tile and 1920 by 1080 clean plate."
+  ],
+  "owner_review_questions": ["A selected. Confirm title fit after CR-007."],
+  "status": "A selected and revised into a wave chase. Concept only."
+}

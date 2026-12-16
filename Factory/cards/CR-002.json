@@ -1,0 +1,21 @@
+{
+  "id": "CR-002",
+  "intent": "Turn Matt’s D/B/A Surge selection into four matched Pink Flamingo phase keys for M4 review.",
+  "outputs": [
+    "Design/Art-Direction.md",
+    "Art/Concept/surge/",
+    "Art/ASSET_LEDGER.md",
+    "Review/builder/CR-002.md",
+    "Art/Reference/phase-keys/"
+  ],
+  "owner_review_questions": [
+    "Do the four matched keys qualify as M4 comparison targets?"
+  ],
+  "status": "Four keys made. Pending Matt’s M4 comparison decision.",
+  "direction": "D lighting, B surface wear, A wave definition. Recessed battery under continuous deck.",
+  "checks": [
+    "Compare landing, bell, arch, lettering and tower against Surge.",
+    "Check the hood, flooded stairs, flat eye, pad, pennants and foam direction.",
+    "Check continuous traction surface, tow line, jet, cargo and full-length surf suit."
+  ]
+}
