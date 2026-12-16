@@ -35,7 +35,7 @@ Every run is a single storm, and the town turns into a different place under you
 - **Tow what matters.** A record-setting foam blank, a cash box its owner insists stays level, a very fragile double-neck guitar. Every pound changes the turn. Wipe out and your haul turns into a floating yard sale.
 - **Rescue the neighbors.** Put the Hendersons and their dog on the sled. June wants the outside line, where the cameras are.
 - **Call your shot.** Before the eye, name your haul and your finish time on live radio. The whole island will remember exactly what you said.
-- **Make the gym.** The party is the crowd at the finish. Bank a perfectly good run on the ramp, or try to clear the school sign with half a bait shop tied to your board.
+- **Make the gym.** The party is the crowd at the finish. Roll up the ramp and bank it, or jump the school sign with everything you've got in tow.
 - **Rebuild between storms.** Raise a seawall or plant a dune, and the next storm runs differently. Somebody local will tell you they told you so.
 
 ## The locals
