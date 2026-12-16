@@ -74,4 +74,4 @@ A · Fruit Crate gives a rectangle of orange slats. **B · String Bag** gives a 
 
 [Compare dimensions against a 1.8 m rider](scale.svg). The drawings enlarge details independently. The **three-story flamingo** in particular is much bigger than the rider in the study suggests. Use the proposed nine-metre reference when judging it against the motel. The [cargo sheet notes](Cargo.md) give the remaining dimensions.
 
-Earlier studies stay out of the selectable rack. [First finishes](studies/02-finishes.png), [race graphics](studies/race/02-finishes.png) and [wide passenger studies](studies/03-tow-rig.png) record the revisions. [Image ledger](../../ASSET_LEDGER.md) · [Builder report](../../../Review/builder/CR-005.md)
+Earlier studies stay out of the selectable rack. [First finishes](studies/02-finishes.png), [race graphics](studies/race/02-finishes.png) and [wide passenger studies](studies/03-tow-rig.png) record the revisions. [Image ledger](../../../Records/CR-005/assets.md) · [Builder report](../../../Review/builder/CR-005.md)
