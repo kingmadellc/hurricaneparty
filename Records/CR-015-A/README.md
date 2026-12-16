@@ -1,0 +1,3 @@
+2026-12-15 · CR-015-A · King Made approved the Build 7 rider progression shown in [front](../../Art/Concept/build-07/rider-front.png) and [chase](../../Art/Concept/build-07/rider-chase.png) views.
+
+These are the two unchanged images from [#23](https://github.com/kingmadellc/hurricaneparty/pull/23). The [recorded hashes](../CR-015/assets.md) still apply. This approval supersedes the provisional status of these two studies. The opening cutscene belongs to the owner. The [guide](../../Design/Build7/README.md) separates the approved look from suggested pickup locations and live implementation work.
