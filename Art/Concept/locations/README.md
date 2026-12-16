@@ -1,6 +1,6 @@
 # Palmetto Key · First district
 
-**CR-004 · Layout and sites approved** · [Canon 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md) · [Phase keys](https://github.com/kingmadellc/hurricaneparty/blob/2dc8a7989ea19a94fb2c0e7747e876f03f4c2b9f/Design/Art-Direction.md) · [Inspection](../../../Review/builder/CR-004.md) · [Image ledger](../../ASSET_LEDGER.md)
+**CR-004 · Layout and sites approved** · [Canon 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md) · [Phase keys](https://github.com/kingmadellc/hurricaneparty/blob/2dc8a7989ea19a94fb2c0e7747e876f03f4c2b9f/Design/Art-Direction.md) · [Inspection](../../../Review/builder/CR-004.md) · [Image ledger](../../../Records/CR-004/assets.md)
 
 From the pier you can see the water tower. From the tower you can see the school gym. From the gym you can see the exact moment somebody decides a bait shop has a drive-through.
 
