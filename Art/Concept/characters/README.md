@@ -1,6 +1,6 @@
 # Palmetto Key casting book
 
-[Art briefs](../../../Design/Characters/README.md) · [Inspection notes](../../../Review/builder/CR-003.md) · [Image ledger](../../ASSET_LEDGER.md) · [Canon 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md)
+[Art briefs](../../../Design/Characters/README.md) · [Inspection notes](../../../Review/builder/CR-003.md) · [Image ledger](../../../Records/CR-003/assets.md) · [Canon 03](https://github.com/kingmadellc/hurricaneparty/blob/2c4a362fbd9c213640c94bb502ce0c0ebb9498f2/Design/HURRICANE-PARTY-Canon.md)
 
 **Owner review** · Open any image at full size. Each row is a separate character proposal. On sheet 13 the letters refer to bow ties. The ages describe the casting brief. The two lines under each image come from draft 03. All artwork is AI-generated · concept only · not for shipping.
 

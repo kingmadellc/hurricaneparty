@@ -51,6 +51,6 @@ Give contenders equal lighting, area and finish. Compare three or four shapes be
 
 Work in fictional Palmetto Key, with original adult characters, invented props and unbranded equipment. Keep the course safe, everyone unhurt, the party alcohol-free and the tone suitable for E10+ / PEGI 7. Use the shared media lease for concept and QA work. Describe colors, materials and lighting directly in prompts.
 
-Store image files in `Art/Concept/characters/`. Log every image in [the asset ledger](../../Art/ASSET_LEDGER.md) with source tool, available model identifier, full prompt, date, **AI-generated · concept only · not for shipping** and **Pending owner**. Inspect the rendered files for extra fingers, duplicated faces, inconsistent views, clipped limbs, mistaken props and gray interior detail in silhouette panels. Record unresolved issues in [the builder report](../../Review/builder/CR-003.md).
+Store image files in `Art/Concept/characters/`. Log every image in [the asset ledger](../../Records/CR-003/assets.md) with source tool, available model identifier, full prompt, date, **AI-generated · concept only · not for shipping** and **Pending owner**. Inspect the rendered files for extra fingers, duplicated faces, inconsistent views, clipped limbs, mistaken props and gray interior detail in silhouette panels. Record unresolved issues in [the builder report](../../Review/builder/CR-003.md).
 
 The gallery records Matt’s selections. A chosen direction still needs a separate review before any production use.
