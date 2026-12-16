@@ -1,6 +1,6 @@
 # HURRICANE PARTY
 
-[Canon](Design/HURRICANE-PARTY-Canon.md) · [Plan](Design/Plan.md) · [Factory](Factory/FACTORY.md) · [Progress](progress.md)
+[Canon](Design/HURRICANE-PARTY-Canon.md) · [Plan](Design/Plan.md) · [Factory](Factory/FACTORY.md) · [Project records](Records/) · [Earlier progress](progress.md)
 
 Factory Zero is in progress. This branch contains a headless engineering fixture and an unverified UE 5.8 project shell. There is no playable build yet.
 
