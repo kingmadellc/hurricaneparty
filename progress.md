@@ -31,3 +31,5 @@
 2026-12-14 · CR-013-A-04 · Prepared the [white, apricot and Surge proofs](Review/builder/CR-013.md#white-apricot-and-surge) with a longer continuous y loop. Checked the lighting, character silhouette, both small sizes and source registration. Verified the private files and archive. Owner review remains open.
 
 2026-12-14 · CR-013-A-05 · Owner approved the [white master](Review/builder/CR-013.md#approved-white-master). Verified all eight image files against the prior ledger and the embedded Party layer against its source. Checked the private archive byte for byte. Creative selection is complete. Public clearance remains open.
+
+2026-12-15 · OPS-003 · Rewrote the README around the game from the canon, added the approved wordmark at Art/Brand/hurricane-party-wordmark.png and moved the factory instructions unchanged to Factory/README.md. Ran the repository hygiene tests locally. No game or factory behavior changed.
