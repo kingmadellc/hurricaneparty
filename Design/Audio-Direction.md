@@ -46,4 +46,4 @@ Use one line per event. Protect the launch, cue list and finish clock before pla
 
 At the foot of the ramp hear a handful of shoes scuff. Add two uneven clap sections on the climb. The basketball buzzer marks the stripe once, the band answers after it releases, and the crowd attempts Kit’s two low notes in several incompatible keys. The caller can wait. On a late arrival, a single folding chair snaps shut before June reads the time.
 
-All audio here is AI-generated concept audio, instrumental only. No voice model, real performance, copied recording or imitation. [Ledger](../Art/ASSET_LEDGER.md)
+All audio here is AI-generated concept audio, instrumental only. No voice model, real performance, copied recording or imitation. [Ledger](../Records/CR-008/assets.md)
