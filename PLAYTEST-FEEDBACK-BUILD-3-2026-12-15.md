@@ -63,6 +63,12 @@ Matt's own words from playing the latest build on his PC, recorded live and uned
 - It should just be an unpleasant thing that happens.
 - You lose a second or two getting back on your board.
 
+## 12. Character selection and customization
+
+- Character selection: be able to choose between five or six default characters.
+- Customize your character in the settings menu: everything from hair to facial features to piercings and tattoos to clothing.
+- Over time, add a system for unlocking new gear that you find throughout the world.
+
 ---
 
 *Source: Matt's live dictation after playing the latest build on his PC, Dec 15, 2026. He asked that this be documented and put on GitHub so Codex and his other agents can read it.*
