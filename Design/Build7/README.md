@@ -1,0 +1,22 @@
+# Hurricane Party · Build 7
+
+[![Hurricane Party](../../Art/Brand/White/HP-White.png)](../../Art/Brand/White/HP-White-transparent.png)
+
+**Codex entry point.** Start with the original playable Build 6 on the build machine. Preserve its controls, handling, saves and any work in progress. Check the actual project and current repository instructions. The version of the engine shell in this checkout alone cannot stand in for a verified playable.
+
+[Implementation guide](Guide.md) · [24 ride checks](Ride-checks.csv) · [Original title and key art](../../Art/Brand/README.md) · [Source register](../../Records/CR-015/assets.md)
+
+## First pass
+
+1. Identify the actual Build 6 launch target and make a baseline capture. Compare that project with the guide. Mark what’s present, partial and missing.
+2. Apply the [all-black gift and found layers](Guide.md#default-rider--the-gift-and-the-finds). Leave the opening cutscene to King Made. Use the existing safe entry until then. The signed shirt is a proposal.
+3. Test the same course with and without Biscuit. Add only missing behavior. Then test the photo, wind reversal and cast beats. Keep a playable rollback point at each checkpoint.
+4. Record the real build ID, revision and test results. Keep Windows packages out of the public repository. Validate the package launches from a clean extraction before sharing it privately.
+
+![The gift, the glasses, the jersey](../../Art/Concept/build-07/rider-front.png)
+
+![Three moments from the chase camera](../../Art/Concept/build-07/rider-chase.png)
+
+## The first friend
+
+![Biscuit, the collection basket and the Big Float](../../Art/Concept/build-07/first-friend.png)
