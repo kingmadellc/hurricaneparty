@@ -1,6 +1,8 @@
 # What changed in draft 03
 
-[Read the draft](HURRICANE-PARTY-Canon.md) · [Kess review 01](../CREATIVE-REVIEW.md)
+> **Historical record.** Companion to the archived draft only. See the [current canon](../HURRICANE-PARTY-Canon.md).
+
+[Read the draft](CR-001-Canon-03.md) · [Kess review 01](../../CREATIVE-REVIEW.md)
 
 The chapel opening, the argument with June, Kip’s useful wake, Frankie’s four original calls, the four phase timings and the couch challenge carry forward. Draft 02 asked whether you could get the dog into the picture. Draft 03 asks who’s been missing from it.
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 960" width="1600" height="960" role="img" aria-labelledby="title desc">
+<title id="title">Palmetto Key, first district routes</title>
+<desc id="desc">Surge goes left from the pier past Beach Road and the motel to the strip mall, bait shop and stilt canals. Back wall reverses that flow. Go north past the water tower to finish at the ridge gym. The diner loop and Jo’s surf shop are optional.</desc>
+<defs>
+ <g id="west" fill="#ffd151"><path d="M0 0 34 -18 27 0 34 18Z"/></g>
+ <g id="east" fill="#ff806c"><path d="M0 0 -34 -18 -27 0 -34 18Z"/></g>
+ <circle id="stop" r="12" fill="#0b1926" stroke="#fffbed" stroke-width="6"/>
+ <g id="junction"><circle r="25" fill="#0b1926" stroke="#fffbed" stroke-width="5"/><circle r="7" fill="#fffbed"/></g>
+ <style>text{font-family:DejaVu Sans,sans-serif;fill:#fffbed;font-size:26px;font-weight:700} .small{font-size:20px;fill:#9fb9c8;letter-spacing:2px} .muted{font-size:23px;fill:#c2d6df} .aux{fill:none;stroke:#92adbb;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}</style>
+</defs>
+<rect width="1600" height="960" rx="16" fill="#0b1926"/>
+<text x="64" y="77" style="font-size:42px;letter-spacing:1px">PALMETTO KEY</text>
+<text class="small" x="66" y="115">01   /   ROUTES</text>
+<g text-anchor="end"><text x="1536" y="73" class="small">NORTH ↑</text><text x="1536" y="110" class="muted">Pier to ridge</text></g>
+<g class="aux">
+ <path d="M232 512V374L340 266H452L546 172H630"/>
+ <path d="M400 512V658L505 763H640L780 623V512"/>
+ <path d="M780 512V457L850 387H1016L1141 512"/>
+ <path d="M850 387V296L920 226H1016L1123 333V494"/>
+ <path d="M1280 512V319M1280 512V673L1350 743"/>
+ <path d="M400 512L455 579H526L594 512"/>
+</g>
+<path d="M478 239L546 172H630" stroke="#53dfc3" stroke-linecap="round" stroke-width="13" fill="none"/>
+<g fill="#53dfc3"><path d="M617 150L652 172 617 194Z"/><rect x="660" y="138" width="9" height="68" rx="3"/></g>
+<text x="446" y="123" style="fill:#53dfc3;font-size:31px">Ridge gym</text>
+<use xlink:href="#stop" x="340" y="266"/><text x="340" y="226" text-anchor="middle">Water tower</text>
+<text x="194" y="311" class="small" text-anchor="end">INLAND</text>
+<text x="1430" y="359" class="small">SEAWARD</text>
+<use xlink:href="#stop" x="505" y="763"/><text x="567" y="722" text-anchor="middle">Nia’s diner</text>
+<use xlink:href="#stop" x="920" y="226"/><text x="954" y="180" text-anchor="middle">Motel stairs</text>
+<text x="962" y="269" class="muted" text-anchor="middle">Balcony</text>
+<use xlink:href="#stop" x="943" y="387"/><text x="970" y="348" text-anchor="middle">Chapel aisle</text>
+<use xlink:href="#stop" x="1280" y="319"/><text x="1280" y="277" text-anchor="middle">Beach Road</text>
+<use xlink:href="#stop" x="1350" y="743"/><text x="1415" y="680" text-anchor="middle">Jo’s surf shop</text>
+<text x="540" y="626" class="muted" text-anchor="middle">Shrimp window</text>
+<path d="M232 499H1480" stroke="#ffd151" stroke-width="9"/>
+<path d="M232 525H1480" stroke="#ff806c" stroke-width="9" stroke-dasharray="20 12"/>
+<g>
+ <use xlink:href="#west" x="295" y="499"/><use xlink:href="#west" x="474" y="499"/><use xlink:href="#west" x="656" y="499"/><use xlink:href="#west" x="921" y="499"/><use xlink:href="#west" x="1193" y="499"/><use xlink:href="#west" x="1360" y="499"/>
+ <use xlink:href="#east" x="329" y="525"/><use xlink:href="#east" x="508" y="525"/><use xlink:href="#east" x="690" y="525"/><use xlink:href="#east" x="955" y="525"/><use xlink:href="#east" x="1227" y="525"/><use xlink:href="#east" x="1394" y="525"/>
+</g>
+<use xlink:href="#junction" x="232" y="512"/><use xlink:href="#junction" x="400" y="512"/><use xlink:href="#junction" x="594" y="512"/><use xlink:href="#junction" x="780" y="512"/><use xlink:href="#junction" x="1141" y="512"/><use xlink:href="#junction" x="1280" y="512"/><use xlink:href="#junction" x="1480" y="512"/>
+<g text-anchor="middle">
+ <text x="136" y="462">Stilt house</text><text x="136" y="494">canals</text><text x="400" y="454">Bait shop cut</text><text x="666" y="454">Strip mall</text><text x="976" y="592">Pink Flamingo lot</text><text x="1480" y="461">Pier</text>
+</g>
+<path stroke="#344d5f" stroke-width="2" d="M64 821H1536"/>
+<path d="M72 888H144" stroke="#ffd151" stroke-width="8"/><use xlink:href="#west" x="64" y="888"/><text x="172" y="897">Surge</text>
+<path d="M382 888H455" stroke="#ff806c" stroke-width="8" stroke-dasharray="15 8"/><use xlink:href="#east" x="464" y="888"/><text x="493" y="897">Back wall</text>
+<path d="M810 888H882" class="aux"/><text x="918" y="897">Side routes</text>
+<path d="M1210 888H1282" stroke="#53dfc3" stroke-width="12"/><text x="1312" y="897">Finish ramp</text>
+</svg>
