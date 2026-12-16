@@ -6,6 +6,8 @@
 
 [Implementation guide](Guide.md) · [24 ride checks](Ride-checks.csv) · [Original title and key art](../../Art/Brand/README.md) · [Source register](../../Records/CR-015/assets.md)
 
+**[CR-017 · Character animation handoff](Animation/README.md)** starts with Rae and the other models loaded by the current playable. Use it on the build machine for rigging, motion and matched gameplay comparisons.
+
 ## Approved rider direction
 
 [King Made’s current selection](../../Records/CR-016/README.md) keeps the gifted black suit and found neon glasses. The signed Palmetto 05 jersey has a pink right sleeve, mint left sleeve and a clean 05. The optional green pack sits on Rae’s left hip. Use the [costume sheet](../../Art/Concept/build-07/palmetto-05.png) for these finds. The earlier studies still show the suit and glasses.
