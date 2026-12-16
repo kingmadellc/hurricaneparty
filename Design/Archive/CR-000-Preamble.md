@@ -1,5 +1,7 @@
 # HURRICANE PARTY · Creative pre-production
 
+> **Historical record.** Original brief before the first assignment. For current workflow and per-PR records use [AGENTS.md](../../AGENTS.md). Do not edit the frozen ledgers.
+
 Matt authorizes this track alongside Factory Zero. Begin each session with AGENTS.md, DECISIONS.md, Design/HURRICANE-PARTY-Canon.md (approved draft 02), CREATIVE-REVIEW.md (Kess 01), Art/ASSET_LEDGER.md and progress.md. Treat review suggestions as pitches until approved.
 
 ## The brief

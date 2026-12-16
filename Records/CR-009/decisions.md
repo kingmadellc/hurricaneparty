@@ -1,0 +1,1 @@
+2026-12-12 · CR-009 · Matt challenged the upstairs water source and asked for the latest wardrobe throughout. Keep the upper deck rain-wet and put a wood trolley ramp between the flights. Kip’s wake reaches only its foot. Matt approved the revised visual direction. Full first-M1 scene brief awaits sign-off. Keep the existing technical checks and gates.

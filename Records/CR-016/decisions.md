@@ -1,0 +1,3 @@
+2026-12-16 · CR-016-01 · King Made approved the signed neon Palmetto 05 jersey and optional forest-green pack on Rae’s left hip, superseding the powder-blue jersey and centered pack styling in [CR-015-A-03](../CR-015-A/decisions.md). The original suit and glasses direction stays in effect.
+2026-12-16 · CR-016-02 · King Made approved “Oh for Five” as the story behind the team’s 05. Biscuit chased five fouls and returned zero. June scored it and Len found the balls in his flower bed. The number also nods to Biscuit’s original casting sheet.
+2026-12-16 · CR-016-03 · King Made removed the paw autograph after reviewing the artwork. Keep the team's signatures, number and backstory. Use the [clean 05 sheet](../../Art/Concept/build-07/palmetto-05.png).
