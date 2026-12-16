@@ -127,6 +127,8 @@ Compare against the local score table before enabling. Keep separate bests for s
 
 ## Default rider · The gift and the finds
 
+**Approved by King Made · 2026-12-15** · [Rider decision](../../Records/CR-015-A/README.md)
+
 **One excellent black wetsuit. Everything else has a story.** The opening cutscene will show someone giving her the suit. The owner is creating that scene. Leave the giver, dialogue and exact circumstances open. Only the suit is guaranteed. The rider can finish a storm having found nothing, or wearing a small history of Palmetto Key.
 
 ![The gift, the glasses, the jersey](../../Art/Concept/build-07/rider-front.png)
@@ -260,7 +262,7 @@ These are proposed small-session decision rules. There are no Build 7 test resul
 
 ## Field notes · Source material
 
-The owner specified the gift, black suit, found gear including the glasses, early Biscuit invitation, basket assist and more grounded character work. The signed team jersey, exact locations, dialogue, durations and interaction tuning are proposals. The key art preserves an earlier orange tube and wardrobe. For Build 7 the passenger recess belongs in the collection basket. The black suit is the rider’s base.
+The owner specified the gift, black suit, found gear including the glasses, early Biscuit invitation, basket assist and more grounded character work. King Made approved the rider sheets including the signed Palmetto jersey. The exact locations, dialogue, durations and interaction tuning remain proposals. The key art preserves an earlier orange tube and wardrobe. For Build 7 the passenger recess belongs in the collection basket. The black suit is the rider’s base.
 
 - [Original key art](../../Art/Concept/box-art/README.md) · [White master](../../Art/Brand/README.md) · [Icon](../../Art/Concept/icons/README.md).
 - [Cast](../../Art/Concept/characters/README.md) · [Equipment](../../Art/Concept/props/README.md) · [District](../../Art/Concept/locations/README.md) · [First print](../../Art/Concept/cold-open/README.md).

@@ -6,10 +6,14 @@
 
 [Implementation guide](Guide.md) · [24 ride checks](Ride-checks.csv) · [Original title and key art](../../Art/Brand/README.md) · [Source register](../../Records/CR-015/assets.md)
 
+## Approved rider direction
+
+[King Made approved the front and chase sheets](../../Records/CR-015-A/README.md). The all-black suit is gifted. The neon mirrored glasses, signed powder-blue Palmetto 05 jersey and optional waist pack are found during play. The number is part of the jersey. Keep the suit unmarked.
+
 ## First pass
 
 1. Identify the actual Build 6 launch target and make a baseline capture. Compare that project with the guide. Mark what’s present, partial and missing.
-2. Apply the [all-black gift and found layers](Guide.md#default-rider--the-gift-and-the-finds). Leave the opening cutscene to King Made. Use the existing safe entry until then. The signed shirt is a proposal.
+2. Apply the [all-black gift and found layers](Guide.md#default-rider--the-gift-and-the-finds). Leave the opening cutscene to King Made. Use the existing safe entry until then. King Made approved both rider views. Use these exact images for the model and wardrobe pass.
 3. Test the same course with and without Biscuit. Add only missing behavior. Then test the photo, wind reversal and cast beats. Keep a playable rollback point at each checkpoint.
 4. Record the real build ID, revision and test results. Keep Windows packages out of the public repository. Validate the package launches from a clean extraction before sharing it privately.
 
