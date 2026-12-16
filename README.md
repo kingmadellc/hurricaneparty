@@ -55,6 +55,6 @@ Early development. Private PC playtest builds are running and being tuned; nothi
 
 Hurricane Party is built in Unreal Engine 5.8 by a small studio and a team of AI agents working through an automated, test-first "software factory". The town, its people and every storm are invented.
 
-**Behind the scenes:** [Canon](Design/HURRICANE-PARTY-Canon.md) · [Plan](Design/Plan.md) · [Factory](Factory/FACTORY.md) · [Build instructions](Factory/README.md) · [Progress](progress.md)
+**Behind the scenes:** [Canon](Design/HURRICANE-PARTY-Canon.md) · [Plan](Design/Plan.md) · [Factory](Factory/FACTORY.md) · [Build instructions](Factory/README.md) · [Project records](Records/) · [Earlier progress](progress.md)
 
 <p align="center"><sub>© 2026 King Made LLC · <a href="https://kingmade.co">kingmade.co</a></sub></p>
