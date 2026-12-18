@@ -1,0 +1,3 @@
+2026-12-17 · CR-020-01 · File the E-Powered Inflatables Racing Mode plan as a proposed Build 12+ blueprint. This record does not amend Design/HURRICANE-PARTY-Canon.md, the Build 8 handoff, or the Build 8 input manifest.
+2026-12-17 · CR-020-02 · Build 10 reuse claims in the plan, including src/FirstPrint symbols, describe the private playable track. This public shell does not contain those sources, and this PR does not verify them.
+2026-12-17 · CR-020-03 · No inflatable, circuit, roster entry, or storm phase is selected or cleared. Implementation waits on owner approval. This PR includes no game code, binary, blend file, account, spend, or publish action.

@@ -1,6 +1,6 @@
-2026-12-17 · CR-019 · File the E-Powered inflatables racing mode plan
+2026-12-17 · CR-020 · File the E-Powered inflatables racing mode plan
 
-[Plan](../../Design/E-Powered-Inflatables-Racing-Mode-Plan.md) · [Decisions](decisions.md) · [PR](https://github.com/kingmadellc/hurricaneparty/pulls?q=is%3Apr+CR-019+in%3Atitle)
+[Plan](../../Design/E-Powered-Inflatables-Racing-Mode-Plan.md) · [Decisions](decisions.md) · [PR](https://github.com/kingmadellc/hurricaneparty/pulls?q=is%3Apr+CR-020+in%3Atitle)
 
 The E-Powered Inflatables Racing Mode plan is filed as a Build 12+ design blueprint. It is direction. It is not clearance, and it does not change live canon or the Build 8 handoff.
 
