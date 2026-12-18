@@ -1,0 +1,449 @@
+{
+  "schema": "hurricane-party.cutscene.shotlist.v1",
+  "id": "cs01_opener",
+  "title": "The Opener",
+  "status": "locked",
+  "step": 1,
+  "locked_before_dcc": true,
+  "vibe": "Crazy Taxi x Skate 3 x 1080 x Hydro Thunder, Fortnite-caliber direction",
+  "trigger": "FIRST_LAUNCH_NEW_SAVE",
+  "seen_bit": 1,
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "total_duration_s": 52.0,
+    "total_frames": 3120,
+    "frame_range": "inclusive_start_inclusive_end",
+    "time_range": "start_inclusive_end_exclusive",
+    "frame_note": "Frame N covers [N/60, (N+1)/60) seconds. Shot frame_end is the last frame whose interval ends at t_end_s. The next shot begins at frame_end + 1."
+  },
+  "master_template_target": {
+    "host": "MattAW",
+    "gpu": "RTX 4090",
+    "spend": "Existing local GPU. This file authorizes no purchase, account, or install.",
+    "one_master_scene": true,
+    "blender": {
+      "version": "5.2.5",
+      "engine": "EEVEE Next",
+      "private_rig_file": "Rae-10.blend",
+      "private_rig_in_this_repository": false
+    },
+    "unreal": {
+      "version": "5.8.4",
+      "tool": "Sequencer"
+    },
+    "pre_tuned": [
+      "Cat 5 rain",
+      "Palmetto golden-teal storm lighting",
+      "stylized Fortnite rim shaders",
+      "camera shake rigs"
+    ]
+  },
+  "audio_stems": [
+    {
+      "id": "vo_frankie",
+      "role": "scratch",
+      "performer": "Frankie Vale",
+      "source": "Matt scratch read or local TTS",
+      "picture": "zero_render_radio"
+    },
+    {
+      "id": "vo_jo",
+      "role": "scratch",
+      "performer": "Jo Bell",
+      "source": "Matt scratch read or local TTS",
+      "picture": "on_camera"
+    },
+    {
+      "id": "mx_surf_punk",
+      "role": "score",
+      "name": "FirstPrint surf-punk stem",
+      "bpm": 164,
+      "enters_at_s": 7.0,
+      "canon_note": "Proposed cutscene stem. Live audio direction sketches are 144, 116, and 132 BPM and stay the jingle studies."
+    }
+  ],
+  "cast_rigs": [
+    {
+      "id": "rae",
+      "on_camera": true,
+      "wardrobe": "Street clothes through CS01_S03. The Gift plain black technical wetsuit from the CS01_S04 zipper snap onward. Black seams and hardware, bare feet, tied-back wet hair.",
+      "board": "Homemade electric surf-wake hybrid, signed on the bottom, mint rail charge indicator readable only in the close snap",
+      "private_rig_file": "Rae-10.blend",
+      "private_rig_in_this_repository": false,
+      "build10_controls": ["eye_contact", "wind_blink", "asymmetric_smile", "eye_dart"]
+    },
+    {
+      "id": "jo_bell",
+      "on_camera": true,
+      "role": "shaper",
+      "place": "Jo's Surf Shop shaping bay"
+    },
+    {
+      "id": "biscuit",
+      "on_camera": true,
+      "look": "Cream French bulldog, dark left-eye patch, red bow tie",
+      "shots": ["CS01_S06"]
+    },
+    {
+      "id": "kip",
+      "on_camera": true,
+      "vehicle": "Recovery Partners airboat, gold vinyl wrap",
+      "shots": ["CS01_S05"],
+      "face_required": false
+    },
+    {
+      "id": "frankie_vale",
+      "on_camera": false,
+      "station": "AM 880",
+      "picture": "kitchen radio and Doppler television only"
+    }
+  ],
+  "match_cut_handoff_spec": {
+    "applies_to_shot": "CS01_S07",
+    "blend_ms": 80,
+    "blend_start_s": 51.92,
+    "blend_end_s": 52.0,
+    "blend": "cross_dissolve",
+    "presentation_only": true,
+    "simulation_during_blend": "held",
+    "handoff": "Ride::reset() tick 0",
+    "match": ["camera_fov", "water_height", "yaw"],
+    "live_camera_hz": 120,
+    "skip": "any_button",
+    "skip_lands_on": "Ride::reset() tick 0",
+    "gift_on_skip_or_complete": "Idempotent plain-black suit grant from the Build 7 guide. The scene file is not required to start a ride.",
+    "tick_note": "80 ms is the presentation blend. At 120 Hz that span is 9.6 ticks, so the blend is not a sim-tick count."
+  },
+  "vertical_slice_poc": {
+    "shots": ["CS01_S06", "CS01_S07"],
+    "t_start_s": 42.0,
+    "t_end_s": 52.0,
+    "frame_start": 2520,
+    "frame_end": 3119,
+    "frame_count": 600,
+    "picture_duration_s": 10.0,
+    "phase_0_note": "Phase 0 renders this locked 10.0 s picture. The roadmap's 15 s figure is leader, handles, and review slate around these two shots."
+  },
+  "shots": [
+    {
+      "id": "CS01_S01",
+      "title": "Cold Open — AM 880 Weather Alert",
+      "timecode_start": "0:00",
+      "timecode_end": "0:07",
+      "t_start_s": 0.0,
+      "t_end_s": 7.0,
+      "duration_s": 7.0,
+      "frame_start": 0,
+      "frame_end": 419,
+      "frame_count": 420,
+      "vertical_slice_poc": false,
+      "camera": {
+        "lens_mm": 50,
+        "move": "Static on the kitchen radio, then a rack focus to Rae's eyes",
+        "shake": "none",
+        "end_frame": "Rae's eyes, Build 10 eye-dart"
+      },
+      "lighting": {
+        "key": "Practical kitchen tungsten",
+        "screen": "Television Doppler, Cat 5 palette, cool spill on the near wall",
+        "storm": "Rain audible on the window, no exterior hero view yet"
+      },
+      "acting": {
+        "rae": "Hears the order, slams the radio volume up, eyes come up into the rack. Eye contact and eye-dart from the Build 10 rig. No smile yet.",
+        "frankie": "Off camera. The performance is the radio."
+      },
+      "vo": [
+        {
+          "speaker": "Frankie Vale",
+          "source": "AM 880 kitchen radio",
+          "line": "Evacuation order is mandatory—which means the swell is officially uncrowded."
+        }
+      ],
+      "sfx": [
+        "Kitchen radio band-limited AM 880",
+        "Television Doppler bed under the line",
+        "Volume-slam click",
+        "Rain on the window"
+      ]
+    },
+    {
+      "id": "CS01_S02",
+      "title": "The Sprint Down Beach Road",
+      "timecode_start": "0:07",
+      "timecode_end": "0:15",
+      "t_start_s": 7.0,
+      "t_end_s": 15.0,
+      "duration_s": 8.0,
+      "frame_start": 420,
+      "frame_end": 899,
+      "frame_count": 480,
+      "vertical_slice_poc": false,
+      "camera": {
+        "lens_mm": 24,
+        "height": "low",
+        "move": "Steadicam chase",
+        "lens_fx": "Rain droplets on the lens",
+        "read": "Boarded motels, whipping palms, the loose inflatable flamingo billboard, evacuee headlights streaming inland, Rae sprinting seaward"
+      },
+      "lighting": {
+        "sky": "Outer-bands salt blue",
+        "practicals": "Headlight streaks inland",
+        "accent": "Wet coral and teal rims on motel edges",
+        "palette_source": "Design/Art-Direction.md outer-bands chips are the starting point"
+      },
+      "acting": {
+        "rae": "Full sprint seaward. The board and The Gift are still at the shop, so she is not suited and not carrying the board. Hair tied back."
+      },
+      "vo": [],
+      "sfx": [
+        "164 BPM surf-punk bassline enters on the cut",
+        "Wind in palms",
+        "Flamingo billboard vinyl flapping",
+        "Headlights and wet tire hiss moving inland",
+        "Rae's footfalls on beach-road water"
+      ]
+    },
+    {
+      "id": "CS01_S03",
+      "title": "Bursting Into Jo's Surf Shop",
+      "timecode_start": "0:15",
+      "timecode_end": "0:23",
+      "t_start_s": 15.0,
+      "t_end_s": 23.0,
+      "duration_s": 8.0,
+      "frame_start": 900,
+      "frame_end": 1379,
+      "frame_count": 480,
+      "vertical_slice_poc": false,
+      "camera": {
+        "move": "Whip-pan from the storm-shuttered door to Jo Bell at the shaping bay",
+        "end_frame": "Jo, then Rae in the doorway"
+      },
+      "lighting": {
+        "interior": "Warm tungsten on the shaping bay",
+        "exterior_rim": "Cold cyan storm rim and one lightning flick on the shutters",
+        "split": "Warm face, cold rim"
+      },
+      "acting": {
+        "rae": "Bursts the shuttered door. She is staying.",
+        "jo_bell": "Already at the bay, unsurprised. Deadpan, not a greeting-card smile."
+      },
+      "vo": [
+        {
+          "speaker": "Jo Bell",
+          "line": "Figured you wouldn't leave."
+        }
+      ],
+      "sfx": [
+        "Shutter slap",
+        "Whip-pan air",
+        "Shop room tone against exterior rain",
+        "Distant thunder under the cyan rim"
+      ]
+    },
+    {
+      "id": "CS01_S04",
+      "title": "The Gift — E-Board and Black Wetsuit",
+      "timecode_start": "0:23",
+      "timecode_end": "0:34",
+      "t_start_s": 23.0,
+      "t_end_s": 34.0,
+      "duration_s": 11.0,
+      "frame_start": 1380,
+      "frame_end": 2039,
+      "frame_count": 660,
+      "vertical_slice_poc": false,
+      "camera": {
+        "hero": "Low-angle 360 orbit of the uncovered board and Rae",
+        "montage": "Three 1.0 s snap-zooms",
+        "lens_note": "Orbit stays low. Snaps are inserts, not new shots."
+      },
+      "lighting": {
+        "board": "Warm bay practical on foam and cloth, cool storm rim through the shutter cracks",
+        "battery_insert": "Mint-green charge glow, readable only in the third snap. Art direction keeps this indicator for close-ups."
+      },
+      "acting": {
+        "jo_bell": "Pulls the tarp off the signed custom electric surf-wake hybrid and tosses Rae The Gift black wetsuit.",
+        "rae": "Catches the suit. The suit in picture is the plain black technical suit, black zipper and hardware.",
+        "board": "Signature sits on the bottom, where Jo signs every board, and the orbit is allowed to read it.",
+        "canon_note": "The drive is Rae's homemade surf-wake hybrid. The suit is the gift. Jo shaped and signed the blank."
+      },
+      "vo": [],
+      "sfx": [
+        "Tarp drag",
+        "Suit toss and catch",
+        "Zipper",
+        "Fin-lock click",
+        "Soft battery contact tick under the mint glow"
+      ],
+      "beats": [
+        {
+          "id": "CS01_S04_B01",
+          "title": "Tarp and low 360 orbit",
+          "t_start_s": 23.0,
+          "t_end_s": 28.0,
+          "duration_s": 5.0,
+          "frame_start": 1380,
+          "frame_end": 1679,
+          "frame_count": 300
+        },
+        {
+          "id": "CS01_S04_B02",
+          "title": "Snap zoom — zipper up",
+          "t_start_s": 28.0,
+          "t_end_s": 29.0,
+          "duration_s": 1.0,
+          "frame_start": 1680,
+          "frame_end": 1739,
+          "frame_count": 60
+        },
+        {
+          "id": "CS01_S04_B03",
+          "title": "Snap zoom — fin lock click",
+          "t_start_s": 29.0,
+          "t_end_s": 30.0,
+          "duration_s": 1.0,
+          "frame_start": 1740,
+          "frame_end": 1799,
+          "frame_count": 60
+        },
+        {
+          "id": "CS01_S04_B04",
+          "title": "Snap zoom — mint-green battery glow",
+          "t_start_s": 30.0,
+          "t_end_s": 31.0,
+          "duration_s": 1.0,
+          "frame_start": 1800,
+          "frame_end": 1859,
+          "frame_count": 60
+        },
+        {
+          "id": "CS01_S04_B05",
+          "title": "Orbit settles on the signed bottom",
+          "t_start_s": 31.0,
+          "t_end_s": 34.0,
+          "duration_s": 3.0,
+          "frame_start": 1860,
+          "frame_end": 2039,
+          "frame_count": 180
+        }
+      ]
+    },
+    {
+      "id": "CS01_S05",
+      "title": "The Errand — County-Record Foam Blank and Kip's Wake",
+      "timecode_start": "0:34",
+      "timecode_end": "0:42",
+      "t_start_s": 34.0,
+      "t_end_s": 42.0,
+      "duration_s": 8.0,
+      "frame_start": 2040,
+      "frame_end": 2519,
+      "frame_count": 480,
+      "vertical_slice_poc": false,
+      "camera": {
+        "open": "Over-the-shoulder through rain-streaked shop glass",
+        "read": "Kip's gold Recovery Partners airboat blasts the flooded intersection",
+        "close": "Rae's face, Build 10 asymmetric smirk"
+      },
+      "lighting": {
+        "glass": "Rain beads, tungsten interior reflection, cyan exterior",
+        "boat": "Gold wrap, one hard headlight through the rain"
+      },
+      "acting": {
+        "kip": "Passes at speed. The boat is the performance. Face is optional.",
+        "rae": "Asymmetric smirk on the close. She has already decided.",
+        "jo_bell": "Delivers the errand without chasing Rae to the door."
+      },
+      "vo": [
+        {
+          "speaker": "Jo Bell",
+          "line": "Storm surge took my county-record foam blank—and half the block's gear. Grab it before Kip rents it back to me, and check on June and Biscuit."
+        }
+      ],
+      "sfx": [
+        "Airboat fan, the biggest wake in town, muffled by glass then opening up",
+        "Rain on the pane",
+        "Shop quiet under Jo's line"
+      ],
+      "canon_note": "Live canon: Jo wants her foam blanks back, especially the one she swears broke a county speed record, and she signs boards on the bottom. Kip's published rent-back joke is Kit's guitar. This locked line aims that joke at Jo's blank."
+    },
+    {
+      "id": "CS01_S06",
+      "title": "The Dock Run",
+      "timecode_start": "0:42",
+      "timecode_end": "0:48",
+      "t_start_s": 42.0,
+      "t_end_s": 48.0,
+      "duration_s": 6.0,
+      "frame_start": 2520,
+      "frame_end": 2879,
+      "frame_count": 360,
+      "vertical_slice_poc": true,
+      "camera": {
+        "move": "Heroic crane sweep rising behind Rae",
+        "path": "Sprint onto the timber fishing pier",
+        "read": "Board under her arm, glistening black wetsuit, wind-bent pier flags, Biscuit on the pier ledge"
+      },
+      "lighting": {
+        "key": "Storm rim on the wet suit",
+        "practical": "Pier lamps if they survive the wind",
+        "flags": "Wind-bent, readable direction"
+      },
+      "acting": {
+        "rae": "Sprint, board tucked, eyes down the pier toward the hop",
+        "biscuit": "Cream French bulldog in the red bow tie, barking on the pier ledge. He is picture here. The optional in-play meeting stays a sandbox concern."
+      },
+      "vo": [],
+      "sfx": [
+        "Pier planks",
+        "Flags cracking",
+        "Biscuit bark",
+        "Surf-punk stem stays up"
+      ]
+    },
+    {
+      "id": "CS01_S07",
+      "title": "The Hop and Seamless Sandbox Match-Cut",
+      "timecode_start": "0:48",
+      "timecode_end": "0:52",
+      "t_start_s": 48.0,
+      "t_end_s": 52.0,
+      "duration_s": 4.0,
+      "frame_start": 2880,
+      "frame_end": 3119,
+      "frame_count": 240,
+      "vertical_slice_poc": true,
+      "camera": {
+        "move": "Follow the leap, then settle into the crouching carve",
+        "match_at_s": 51.92,
+        "match": ["camera_fov", "water_height", "yaw"],
+        "end_state": "The last frame is the first live chase view"
+      },
+      "lighting": {
+        "water": "Outer-bands chop, readable lip, no whiteout",
+        "suit": "Wet black, rim only"
+      },
+      "acting": {
+        "rae": "Leaps off the pier dock, slaps the e-board onto the chop, lands in a crouching carve. Both feet find the board before the blend.",
+        "board": "Under the arm at the leap, on the water at the slap, under both feet at the land"
+      },
+      "vo": [],
+      "sfx": [
+        "Dock lip",
+        "Board slap on chop",
+        "Carve spray",
+        "Music ducks under the 80 ms blend so the live mix can take the ride"
+      ],
+      "handoff": {
+        "blend_ms": 80,
+        "blend_start_s": 51.92,
+        "blend_end_s": 52.0,
+        "call": "Ride::reset() tick 0",
+        "skip": "Any button aborts to the same tick 0 with the suit already granted"
+      }
+    }
+  ]
+}
