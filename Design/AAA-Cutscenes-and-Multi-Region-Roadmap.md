@@ -2,7 +2,7 @@
 
 2026-12-17 · CR-018 · Matt approved this standalone plan. It is the copy other agents read. It does not replace [live canon](HURRICANE-PARTY-Canon.md).
 
-[Opener shot list](Cinematics/cs01_opener_shotlist.json) · [How Step 2 consumes it](Cinematics/README.md) · [Record](../Records/CR-018/README.md)
+[Opener shot list](Cinematics/cs01_opener_shotlist.json) · [How Step 2 consumes it](Cinematics/README.md) · [Record](../Records/CR-018/README.md) · [Pre-render character lock](#pre-render-character-lock-cr-021-dependency) · [CR-022](../Records/CR-022/README.md)
 
 ## How to read the tags
 
@@ -170,6 +170,8 @@ The production lock, including camera, lighting, acting, VO, SFX, and the Phase 
 | `CS01_S06` | 0:42–0:48 | 2520–2879 | The dock run. `vertical_slice_poc: true`. Crane sweep rising behind Rae as she sprints onto the timber fishing pier, board under her arm, suit glistening. Biscuit barks in the bow tie on the pier ledge. Pier flags bend in the wind. |
 | `CS01_S07` | 0:48–0:52 | 2880–3119 | The hop. `vertical_slice_poc: true`. Rae leaps off the dock, slaps the board onto the chop, and lands in a crouching carve. From 51.92 s to 52.0 s, an 80 ms cross-dissolve matches camera FOV, water height, and yaw to `Ride::reset()` tick 0. Any button skips straight to that same tick. |
 
+Shots `CS01_S06` and `CS01_S07` are the Phase 0 picture. Before any render of those two shots, or any final VO, read [Pre-Render Character Lock (CR-021 Dependency)](#pre-render-character-lock-cr-021-dependency). The names in this table stay the CR-018 lock until that gate is satisfied in its own record.
+
 Shot 5's line is locked performance copy. Canon wording for the want is "the one she swears broke a county speed record," and the published rent-back joke is Kip handing Kit a brochure for the guitar. The opener aims that joke at Jo's blank on purpose.
 
 Shot 4's suit is The Gift. The board's drive stays Rae's homemade hybrid. Jo shaped it and signed the bottom.
@@ -230,7 +232,19 @@ Blacktip reads, if the proposal proceeds, stay non-injurious obstacles. The cano
 
 Each phase is `[Proposed]` work on top of the locked Step 1 list. None of them is authorized game code in this PR.
 
+### Pre-Render Character Lock (CR-021 Dependency)
+
+> **Before rendering Phase 0 PoC (`CS01_S06`–`CS01_S07`) or recording final VO,** lock the canon character updates defined in CR-021 ([`Design/World-Polish-Region-Unlocks-and-Rename-Plan.md`](World-Polish-Region-Unlocks-and-Rename-Plan.md), [PR #33](https://github.com/kingmadellc/hurricaneparty/pull/33)).
+
+`[Proposed]` This callout is a gate for the agent who picks up the Phase 0 opener. It does not apply the renames, does not edit [cs01_opener_shotlist.json](Cinematics/cs01_opener_shotlist.json), and does not change live canon. The shot list still names Rae and Biscuit. CR-021 is open direction. Owner approval of that plan is still required before a rename, a remodel, a Phase 0 scene, or final VO.
+
+1. **Step 0 (Collision Fix):** Rename Pelican Cut's existing angler NPC from `Mae` to **Cora** across all 7 Build 10 source files (`fleet.h`, `locals.inl`, `lettering.inl`, `wardrobe.h`, `outskirts.inl`, `waterfront.inl`, `README.md`).
+2. **Protagonist Rename:** Rename `Rae` → **Mae** (replacing `Rae` references in `cs01_opener_shotlist.json`, Blender rig exports, and UI strings).
+3. **Dog Rename & Remodel:** Rename `Biscuit` → **Finley** and remodel as a **silver-grey Labrador** (replacing `Biscuit` references in `cs01_opener_shotlist.json`, `biscuit.inl` → `finley.inl`, and Blender masters).
+
 ### Phase 0 · Do now
+
+Do not open this slice until the [pre-render character lock](#pre-render-character-lock-cr-021-dependency) above is satisfied. Shots 6 and 7 still name Rae and Biscuit in the locked JSON.
 
 A vertical slice of shots 6 and 7 on MattAW's RTX 4090: the pier sprint and the dock hop.
 
